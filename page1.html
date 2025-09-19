@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permohonan SKK Konstruksi</title>
+    <style>
+        :root {
+            --primary-color: #FF8741;
+            --primary-dark: #E67638;
+            --primary-light: #FFA368;
+            --secondary-color: #2D3748;
+            --light-gray: #F7FAFC;
+            --medium-gray: #E2E8F0;
+            --dark-gray: #718096;
+            --white: #FFFFFF;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f5f5f5; color: var(--secondary-color); padding: 20px; }
+        .container { max-width: 1000px; margin: 20px auto; padding: 40px; background-color: var(--white); border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); }
+        .main-title { text-align: center; font-size: 28px; font-weight: bold; color: var(--secondary-color); margin-bottom: 40px; letter-spacing: 1px; }
+        .section-title { text-align: center; font-size: 24px; font-weight: bold; color: var(--primary-color); margin-bottom: 30px; }
+        .form-group { margin-bottom: 20px; position: relative; }
+        label { display: block; margin-bottom: 8px; font-weight: 500; color: var(--secondary-color); font-size: 16px; }
+        .required:after { content: " *"; color: #e53e3e; }
+        input[type="text"], input[type="number"], select { width: 100%; padding: 10px 12px; border: 1px solid var(--medium-gray); border-radius: 4px; font-size: 14px; transition: border-color 0.2s; background-color: var(--white); }
+        input[type="text"]:focus, input[type="number"]:focus, select:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 2px rgba(255, 135, 65, 0.2); }
+        input[type="text"]::placeholder, input[type="number"]::placeholder { color: var(--dark-gray); font-style: italic; }
+        select { cursor: pointer; appearance: none; -webkit-appearance: none; -moz-appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 12px center; background-size: 16px; padding-right: 40px; }
+        .btn { padding: 10px 20px; border-radius: 4px; font-weight: 500; cursor: pointer; transition: background-color 0.2s; border: none; font-size: 14px; }
+        .btn-primary { background-color: var(--primary-color); color: white; }
+        .btn-primary:hover { background-color: var(--primary-dark); }
+        .btn-outline { background-color: transparent; border: 1px solid var(--medium-gray); color: var(--secondary-color); }
+        .btn-outline:hover { background-color: var(--light-gray); }
+        .form-actions { display: flex; justify-content: space-between; gap: 10px; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--medium-gray); }
+        .info-text { font-size: 13px; color: var(--dark-gray); margin-top: 5px; }
+        .error-border { border-color: #e53e3e !important; }
+        .success-border { border-color: #38a169 !important; }
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center; }
+        .modal-content { background-color: white; padding: 25px; border-radius: 8px; width: 400px; max-width: 90%; box-shadow: 0 4px 20px rgba(0,0,0,0.15); animation: modalFadeIn 0.3s; }
+        @keyframes modalFadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .modal-title { color: var(--primary-color); font-size: 20px; font-weight: 600; }
+        .modal-close { color: var(--dark-gray); font-size: 24px; cursor: pointer; font-weight: bold; }
+        .modal-body { margin-bottom: 25px; color: var(--secondary-color); line-height: 1.5; }
+        .modal-footer { display: flex; justify-content: flex-end; gap: 10px; }
+        .mt-2 { margin-top: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">PERMOHONAN SKK KONSTRUKSI</h1>
+        <h2 class="section-title">Data Diri</h2>
+        
+        <form id="skkForm">
+            <div class="form-group">
+                <label for="pendidikan" class="required">Jenjang Pendidikan</label>
+                <select id="pendidikan" name="pendidikan" class="form-control" required>
+                    <option value="">Pilih Jenjang Pendidikan</option>
+                </select>
+                <p class="info-text">Pilihlah jenjang pendidikan yang linear dengan jabatan kerja yang akan diajukan.</p>
+            </div>
+            
+
+            <div class="form-group">
+                <label for="program-studi" class="required">Program Studi</label>
+                <select id="program-studi" name="program-studi" class="form-control" required onchange="toggleLainnyaInput(this)">
+                    <option value="">Pilih Program Studi</option>
+                </select>
+                <input type="text" id="program-studi-lainnya" name="program-studi-lainnya" class="form-control mt-2" placeholder="Isi Program Studi Anda" style="display: none;">
+            </div>
+
+            <div class="form-group">
+                <label for="tahun-lulus" class="required">Bulan dan Tahun Lulus</label>
+                <div style="display: flex; gap: 10px;">
+                    <select id="bulan-lulus" name="bulan-lulus" class="form-control" required>
+                        <option value="">Pilih Bulan</option>
+                    </select>
+                    <select id="tahun-lulus" name="tahun-lulus" class="form-control" required>
+                        <option value="">Pilih Tahun</option>
+                    </select>
+                </div>
+                <p class="info-text">Masukkan bulan dan tahun kelulusan Anda.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="pengalaman" class="required">Pengalaman (Isi dalam bentuk bulan)</label>
+                <input type="number" id="pengalaman" name="pengalaman" class="form-control" placeholder="Contoh: 24" required>
+                <p class="info-text">Masukkan pengalaman kerja dalam bentuk jumlah bulan. Pengalaman kerja yang dimasukkan dihitung sejak lulus jenjang pendidikan pada data di atas</p>
+            </div>
+        </form>
+
+        <div class="form-actions">
+            <button type="button" class="btn btn-outline" onclick="goBack()">
+                ← Sebelumnya
+            </button>
+            <button type="button" class="btn btn-primary" onclick="goNext()">Selanjutnya →</button>
+        </div>
+    </div>
+
+    <div id="errorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Perhatian</div>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body" id="errorMessage"></div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="confirmError">Mengerti</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Berhasil</div>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">Data berhasil disimpan! Melanjutkan ke halaman berikutnya...</div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="confirmSuccess">Lanjutkan</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let dummyData = {};
+
+        function populateBulanOptions() {
+            const bulanSelect = document.getElementById('bulan-lulus');
+            const namaBulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+            namaBulan.forEach((bulan, index) => {
+                bulanSelect.appendChild(new Option(bulan, index + 1));
+            });
+        }
+        
+        function populateTahunOptions() {
+            const tahunSelect = document.getElementById('tahun-lulus');
+            const tahunSekarang = new Date().getFullYear();
+            for (let tahun = tahunSekarang; tahun >= 1950; tahun--) {
+                tahunSelect.appendChild(new Option(tahun, tahun));
+            };
+        }
+
+        async function loadDummyData() {
+            try {
+                const response = await fetch('./skk-filters.json');
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                dummyData = await response.json();
+            } catch (error) {
+                console.error('Gagal memuat data filter:', error);
+                dummyData = {
+                    educationLevels: { "s1": "S1/D4", "d3": "D3", "smk": "SMK" },
+                    programStudies: { "konstruksi": ["Teknik Sipil", "Arsitektur"] }
+                };
+            } finally {
+                populatePendidikanOptions();
+                loadSavedData();
+            }
+        }
+
+        function populatePendidikanOptions() {
+            const pendidikanSelect = document.getElementById('pendidikan');
+            pendidikanSelect.innerHTML = '<option value="">Pilih Jenjang Pendidikan</option>';
+            Object.entries(dummyData.educationLevels).forEach(([key, value]) => {
+                pendidikanSelect.appendChild(new Option(value, key));
+            });
+        }
+
+        function updateProgramStudiOptions(selectedPendidikan) {
+            const programStudiSelect = document.getElementById('program-studi');
+            programStudiSelect.innerHTML = '<option value="">Pilih Program Studi</option>';
+            if (selectedPendidikan && dummyData.programStudies) {
+                const allPrograms = new Set(Object.values(dummyData.programStudies).flat());
+                Array.from(allPrograms).sort().forEach(program => {
+                    programStudiSelect.appendChild(new Option(program, program.toLowerCase().replace(/\s+/g, '-')));
+                });
+                programStudiSelect.appendChild(new Option('Lainnya', 'lainnya'));
+            }
+        }
+        
+        function saveFormData() {
+            const data = Object.fromEntries(new FormData(document.getElementById('skkForm')));
+            let allData = JSON.parse(localStorage.getItem('skk-form-data') || '{}');
+            allData.page1 = data;
+            allData.lastPage = 1;
+            localStorage.setItem('skk-form-data', JSON.stringify(allData));
+            return data;
+        }
+        
+        function loadSavedData() {
+            const savedData = JSON.parse(localStorage.getItem('skk-form-data') || '{}');
+            const data = savedData.page1;
+            if (data) {
+                Object.keys(data).forEach(key => {
+                    const element = document.getElementById(key);
+                    if (element) {
+                        if (key === 'pendidikan') {
+                            element.value = data[key];
+                            updateProgramStudiOptions(data[key]);
+                        }
+                        element.value = data[key];
+                        if (key === 'program-studi') {
+                            toggleLainnyaInput(element);
+                            if (data[key] === 'lainnya' && data['program-studi-lainnya']) {
+                                document.getElementById('program-studi-lainnya').value = data['program-studi-lainnya'];
+                            }
+                        }
+                    }
+                });
+            }
+        }
+
+        function validateForm() {
+            const formData = new FormData(document.getElementById('skkForm'));
+            const errors = [];
+            const requiredFields = {'pendidikan': 'Pendidikan', 'program-studi': 'Program Studi', 'bulan-lulus': 'Bulan Lulus', 'tahun-lulus': 'Tahun Lulus', 'pengalaman': 'Pengalaman'};
+            
+            for (const [id, name] of Object.entries(requiredFields)) {
+                if (!formData.get(id)) errors.push(`${name} harus diisi.`);
+            }
+            
+            if (formData.get('program-studi') === 'lainnya' && !formData.get('program-studi-lainnya').trim()) {
+                errors.push('Program studi lainnya harus diisi.');
+            }
+            
+            const bulanLulus = parseInt(formData.get('bulan-lulus'));
+            const tahunLulus = parseInt(formData.get('tahun-lulus'));
+            const pengalamanBulan = parseInt(formData.get('pengalaman'));
+
+            if (tahunLulus && bulanLulus && pengalamanBulan >= 0) {
+                const tanggalLulus = new Date(tahunLulus, bulanLulus - 1);
+                const tanggalSekarang = new Date();
+
+                if (tanggalLulus > tanggalSekarang) {
+                    errors.push('Tanggal lulus tidak boleh di masa depan.');
+                } else {
+                    const totalBulanSejakLulus = (tanggalSekarang.getFullYear() - tanggalLulus.getFullYear()) * 12 + (tanggalSekarang.getMonth() - tanggalLulus.getMonth());
+                    if (pengalamanBulan > totalBulanSejakLulus) {
+                        errors.push('Lama pengalaman tidak boleh melebihi rentang waktu sejak kelulusan.');
+                    }
+                }
+            }
+            
+            if (pengalamanBulan < 0 || pengalamanBulan > 720) {
+                 errors.push('Pengalaman harus antara 0-720 bulan.');
+            }
+
+            return errors;
+        }
+
+        function showErrorModal(messages) {
+             const errorContainer = document.getElementById('errorMessage');
+             errorContainer.innerHTML = '';
+            if (Array.isArray(messages) && messages.length > 0) {
+                const list = document.createElement('ul');
+                list.style.cssText = 'padding-left: 20px; text-align: left; margin: 0;';
+                messages.forEach(msg => list.appendChild(Object.assign(document.createElement('li'), { textContent: msg })));
+                errorContainer.innerHTML = '<p style="margin-bottom: 10px;">Mohon perbaiki kesalahan berikut:</p>';
+                errorContainer.appendChild(list);
+            }
+            document.getElementById('errorModal').style.display = 'flex';
+        }
+
+        function showSuccessModal() {
+            document.getElementById('successModal').style.display = 'flex';
+        }
+
+        function goBack() {
+            console.log('Tombol "Sebelumnya" diklik di page1.html');
+            window.location.href = 'page0.html'; // Navigate to page0.html
+        }
+
+        function goNext() {
+            const errors = validateForm();
+            if (errors.length > 0) {
+                showErrorModal(errors);
+                return;
+            }
+            saveFormData();
+            showSuccessModal();
+        }
+        
+        function toggleLainnyaInput(select) {
+            const lainnyaInput = document.getElementById("program-studi-lainnya");
+            const isLainnya = select.value === "lainnya";
+            lainnyaInput.style.display = isLainnya ? "block" : "none";
+            lainnyaInput.required = isLainnya;
+            if (!isLainnya) lainnyaInput.value = "";
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            populateBulanOptions();
+            populateTahunOptions();
+            loadDummyData();
+
+            document.getElementById('pendidikan').addEventListener('change', (e) => updateProgramStudiOptions(e.target.value));
+            
+            document.querySelectorAll('.modal-close').forEach(el => el.addEventListener('click', (e) => e.target.closest('.modal').style.display = 'none'));
+            window.addEventListener('click', (e) => { if (e.target.classList.contains('modal')) e.target.style.display = 'none'; });
+            document.getElementById('confirmError').addEventListener('click', () => document.getElementById('errorModal').style.display = 'none');
+            document.getElementById('confirmSuccess').addEventListener('click', () => {
+                document.getElementById('successModal').style.display = 'none';
+                window.location.href = 'page2.html';
+            });
+        });
+    </script>
+</body>
+</html>

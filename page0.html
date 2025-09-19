@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permohonan SKK Konstruksi - Daftar Pengajuan</title>
+    <style>
+        :root {
+            --primary-color: #FF8741;
+            --primary-dark: #E67638;
+            --primary-light: #FFA368;
+            --secondary-color: #2D3748;
+            --light-gray: #F7FAFC;
+            --medium-gray: #E2E8F0;
+            --dark-gray: #718096;
+            --white: #FFFFFF;
+            --green: #38A169;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: var(--secondary-color);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 40px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            border: none;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--medium-gray);
+            color: var(--secondary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--light-gray);
+        }
+
+        .table-container {
+            border: 1px solid var(--medium-gray);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .table-header {
+            display: flex;
+            background-color: var(--primary-light);
+            font-weight: bold;
+            padding: 12px 15px;
+            color: var(--secondary-color);
+            font-size: 15px;
+        }
+
+        .table-row {
+            display: flex;
+            padding: 12px 15px;
+            border-top: 1px solid var(--medium-gray);
+            align-items: center;
+        }
+
+        .table-row:nth-child(even) {
+            background-color: var(--light-gray);
+        }
+
+        .table-cell {
+            flex: 1;
+            padding: 0 5px;
+            word-break: break-word;
+        }
+
+        .table-cell.col-no {
+            flex: 0 0 50px; /* Fixed width for No column */
+            text-align: center;
+        }
+
+        .table-cell.col-status {
+            flex: 0 0 120px; 
+            text-align: center;
+        }
+
+        .table-cell.col-actions {
+            flex: 0 0 100px; 
+            text-align: center;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        .status-pending {
+            background-color: var(--primary-color);
+        }
+
+        .status-approved {
+            background-color: var(--green);
+        }
+
+        .status-rejected {
+            background-color: #e53e3e;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: var(--dark-gray);
+            font-style: italic;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            width: 500px;
+            max-width: 90%;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            animation: modalFadeIn 0.3s;
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            color: var(--dark-gray);
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .modal-body {
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+            line-height: 1.5;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed var(--medium-gray);
+            font-size: 14px;
+        }
+        .summary-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .summary-label {
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+        .summary-value {
+            color: var(--dark-gray);
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            .main-title {
+                font-size: 24px;
+            }
+            .section-title {
+                font-size: 20px;
+            }
+            .section-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+            .table-header, .table-row {
+                flex-wrap: wrap;
+            }
+            .table-cell {
+                flex: 1 1 100%; 
+                margin-bottom: 5px;
+            }
+            .table-cell.col-no,
+            .table-cell.col-status,
+            .table-cell.col-actions {
+                flex: 1 1 auto;
+                text-align: left;
+            }
+            .table-cell.col-actions .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">PERMOHONAN SKK KONSTRUKSI</h1>
+        
+        <div class="section-header">
+            <h2 class="section-title">Daftar Pengajuan</h2>
+            <button type="button" class="btn btn-primary" onclick="goInput()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-pen"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4Z"/></svg>
+                Input
+            </button>
+        </div>
+
+        <div class="table-container" id="submission-table">
+            <div class="table-header">
+                <div class="table-cell col-no">No</div>
+                <div class="table-cell">Jenis SKK</div>
+                <div class="table-cell">Tanggal Dibuat</div>
+                <div class="table-cell col-status">Status</div>
+                <div class="table-cell col-actions">Aksi</div>
+            </div>
+            <div id="table-body">
+                 Submission rows will be inserted here 
+            </div>
+            <div class="empty-state" id="empty-state" style="display: none;">Belum ada pengajuan SKK. Klik "Input" untuk memulai.</div>
+        </div>
+    </div>
+
+     View Details Modal 
+    <div id="viewModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Detail Pengajuan SKK</div>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body" id="viewModalBody">
+                 Details will be inserted here 
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="confirmView">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let dummyData = {};
+
+        // Load dummy(for now) data (for job position and classification names)
+        async function loadDummyData() {
+            try {
+                const response = await fetch('./skk-filters.json');
+                dummyData = await response.json();
+            } catch (error) {
+                console.error('Error loading dummy data:', error);
+                // Fallback dummy data if fetch fails
+                dummyData = {
+                    classifications: {
+                        "arsitektur": "Arsitektur",
+                        "sains-rekayasa-teknik": "Sains Rekayasa Teknik",
+                        "sipil": "Sipil",
+                        "mekanikal": "Mekanikal",
+                        "elektrikal": "Elektrikal",
+                        "tata-lingkungan": "Tata Lingkungan",
+                        "perencanaan-wilayah-kota": "Perencanaan Wilayah dan Kota",
+                        "arsitektur-lanskap-iluminasi-interior": "Arsitektur Lanskap, Iluminasi dan Design Interior",
+                        "manajemen": "Manajemen"
+                    },
+                    jobPositions: {
+                        "sipil": {
+                            "4": [{ id: "ahli-muda-sipil", name: "Ahli Muda Sipil", requiredPrograms: ["konstruksi"] }]
+                        }
+                    }
+                };
+            }
+        }
+
+        // Get readable jabatan text from job positions data
+        function getJabatanText(value) {
+            if (!dummyData.jobPositions) {
+                return value.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+            }
+        
+            // Search through all classifications and levels to find the job
+            for (const [classification, levels] of Object.entries(dummyData.jobPositions)) {
+                for (const [level, jobs] of Object.entries(levels)) {
+                    const job = jobs.find(j => j.id === value);
+                    if (job) {
+                        return job.name;
+                    }
+                }
+            }
+        
+            return value.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        // Get readable klasifikasi text
+        function getKlasifikasiText(value) {
+            if (dummyData.classifications && dummyData.classifications[value]) {
+                return dummyData.classifications[value];
+            }
+            return value.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        // Load submissions from localStorage
+        function loadSubmissions() {
+            const submissions = JSON.parse(localStorage.getItem('skk-final-registration') || '[]');
+            return Array.isArray(submissions) ? submissions : [submissions]; // Ensure it's an array
+        }
+
+        // Render submissions to the table
+        function renderSubmissions() {
+            const tableBody = document.getElementById('table-body');
+            const emptyState = document.getElementById('empty-state');
+            tableBody.innerHTML = ''; 
+
+            const submissions = loadSubmissions();
+
+            if (submissions.length === 0) {
+                emptyState.style.display = 'block';
+                return;
+            } else {
+                emptyState.style.display = 'none';
+            }
+
+            submissions.forEach((submission, index) => {
+                const row = document.createElement('div');
+                row.className = 'table-row';
+
+                const jenisSkk = submission.page2 ? `${getJabatanText(submission.page2['jenis-jabatan'])} (${getKlasifikasiText(submission.page2.klasifikasi)})` : '-';
+                const tanggalDibuat = submission.registrationDate ? new Date(submission.registrationDate).toLocaleDateString('id-ID', { year: 'numeric', month: 'long', day: 'numeric' }) : '-';
+                const status = 'Pending'; // Default status for now
+
+                row.innerHTML = `
+                    <div class="table-cell col-no">${index + 1}</div>
+                    <div class="table-cell">${jenisSkk}</div>
+                    <div class="table-cell">${tanggalDibuat}</div>
+                    <div class="table-cell col-status"><span class="status-badge status-pending">${status}</span></div>
+                    <div class="table-cell col-actions">
+                        <button type="button" class="btn btn-outline" onclick="viewSubmission(${index})">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                            View
+                        </button>
+                    </div>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        // Navigate ke page1.html to start a new input
+        function goInput() {
+            // Clear previous form data to start fresh
+            localStorage.removeItem('skk-form-data');
+            window.location.href = 'page1.html';
+        }
+
+        // Show submission details in a modal
+        function viewSubmission(index) {
+            const submissions = loadSubmissions();
+            const submission = submissions[index];
+            const modalBody = document.getElementById('viewModalBody');
+            modalBody.innerHTML = ''; // Clear previous content
+
+            if (!submission) {
+                modalBody.textContent = 'Data pengajuan tidak ditemukan.';
+                document.getElementById('viewModal').style.display = 'flex';
+                return;
+            }
+
+            // Display details from page1, page2, page3, page4
+            const details = [
+                { label: 'Jenjang Pendidikan', value: submission.page1?.pendidikan || '-' },
+                { label: 'Program Studi', value: submission.page1?.['program-studi'] === 'lainnya' ? submission.page1?.['program-studi-lainnya'] : submission.page1?.['program-studi'] || '-' },
+                { label: 'Waktu Lulus', value: submission.page1?.['bulan-lulus'] && submission.page1?.['tahun-lulus'] ? `${new Date(submission.page1['tahun-lulus'], submission.page1['bulan-lulus'] - 1).toLocaleString('id-ID', { month: 'long', year: 'numeric' })}` : '-' },
+                { label: 'Pengalaman (bulan)', value: submission.page1?.pengalaman || '-' },
+                { label: 'Jenjang SKK', value: submission.page2?.['jenjang-skk'] ? `Jenjang ${submission.page2['jenjang-skk']}` : '-' },
+                { label: 'Klasifikasi', value: submission.page2?.klasifikasi ? getKlasifikasiText(submission.page2.klasifikasi) : '-' },
+                { label: 'Jenis Jabatan Kerja', value: submission.page2?.['jenis-jabatan'] ? getJabatanText(submission.page2['jenis-jabatan']) : '-' },
+                { label: 'Memiliki SKK Lain?', value: submission.page2?.['memiliki-skk-lain'] === 'sudah' ? 'Sudah' : 'Belum' },
+                { label: 'Jumlah SKK Dimiliki', value: submission.page2?.['jumlah-skk'] || '-' },
+                { label: 'NPWP', value: submission.page4?.npwp || '-' },
+                { label: 'Email', value: submission.page4?.email || '-' },
+                { label: 'WhatsApp Aktif', value: submission.page4?.whatsapp || '-' },
+                { label: 'File KTP', value: submission.page4?.ktpFileName || 'Belum diunggah' },
+                { label: 'File Ijazah', value: submission.page4?.ijazahFileName || 'Belum diunggah' },
+                { label: 'Tanggal Pengajuan', value: submission.registrationDate ? new Date(submission.registrationDate).toLocaleString('id-ID') : '-' },
+                { label: 'Status', value: 'Pending' }
+            ];
+
+            details.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'summary-item';
+                div.innerHTML = `<span class="summary-label">${item.label}:</span><span class="summary-value">${item.value}</span>`;
+                modalBody.appendChild(div);
+            });
+
+            document.getElementById('viewModal').style.display = 'flex';
+        }
+
+        // Modal event handlers
+        document.querySelectorAll('.modal-close, .modal').forEach(element => {
+            element.addEventListener('click', function(e) {
+                if (e.target === this || e.target.classList.contains('modal-close')) {
+                    this.style.display = 'none';
+                }
+            });
+        });
+
+        document.getElementById('confirmView').addEventListener('click', function() {
+            document.getElementById('viewModal').style.display = 'none';
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', async function() {
+            await loadDummyData(); // Load dummy data first
+            renderSubmissions(); // Then render submissions
+        });
+    </script>
+</body>
+</html>

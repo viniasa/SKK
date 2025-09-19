@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permohonan SKK Konstruksi - Pendaftaran SKK</title>
+    <style>
+        :root {
+            --primary-color: #FF8741;
+            --primary-dark: #E67638;
+            --primary-light: #FFA368;
+            --secondary-color: #2D3748;
+            --light-gray: #F7FAFC;
+            --medium-gray: #E2E8F0;
+            --dark-gray: #718096;
+            --disabled-gray: #A0AEC0;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: var(--secondary-color);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 40px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--secondary-color);
+            font-size: 16px;
+        }
+
+        .required:after {
+            content: " *";
+            color: #e53e3e;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 4px;
+            font-size: 14px;
+            transition: border-color 0.2s, background-color 0.2s;
+            background-color: var(--white);
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 2px rgba(255, 135, 65, 0.2);
+        }
+
+        input[type="text"]:disabled,
+        input[type="number"]:disabled,
+        select:disabled {
+            background-color: var(--light-gray);
+            color: var(--disabled-gray);
+            border-color: var(--medium-gray);
+            cursor: not-allowed;
+        }
+
+        input[type="text"]::placeholder,
+        input[type="number"]::placeholder {
+            color: var(--dark-gray);
+            font-style: italic;
+        }
+
+        select {
+            cursor: pointer;
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            background-size: 16px;
+            padding-right: 40px;
+        }
+
+        select:disabled {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A0AEC0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+            cursor: not-allowed;
+        }
+
+        select option {
+            padding: 10px;
+            background-color: var(--white);
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            border: none;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--medium-gray);
+            color: var(--secondary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--light-gray);
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid var(--medium-gray);
+        }
+
+        .info-text {
+            font-size: 13px;
+            color: var(--dark-gray);
+            margin-top: 5px;
+        }
+
+        /* Validation styles */
+        .form-control:invalid {
+            border-color: var(--medium-gray);
+        }
+
+        .form-control:valid {
+            border-color: var(--primary-light);
+        }
+
+        .error-border {
+            border-color: #e53e3e !important;
+        }
+
+        .success-border {
+            border-color: #38a169 !important;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 25px;
+            border-radius: 8px;
+            width: 400px;
+            max-width: 90%;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            animation: modalFadeIn 0.3s;
+        }
+
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            color: var(--primary-color);
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            color: var(--dark-gray);
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .modal-body {
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+            line-height: 1.5;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+
+            .main-title {
+                font-size: 24px;
+            }
+
+            .section-title {
+                font-size: 20px;
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        /* Simple Table Styles */
+        .skk-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            padding: 15px;
+            background-color: var(--light-gray);
+            border-radius: 6px;
+            border: 1px solid var(--medium-gray);
+        }
+
+        .skk-row-number {
+            font-weight: 600;
+            color: var(--secondary-color);
+            font-size: 16px;
+            min-width: 20px;
+        }
+
+        .skk-field {
+            flex: 1;
+        }
+
+        .skk-field input[type="text"],
+        .skk-field select {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 4px;
+            font-size: 14px;
+            background-color: var(--white);
+            transition: border-color 0.2s;
+        }
+
+        .skk-field input[type="text"]:focus,
+        .skk-field select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 2px rgba(255, 135, 65, 0.2);
+        }
+
+        .skk-field input[type="text"]::placeholder {
+            color: var(--dark-gray);
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .skk-row {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+            
+            .skk-row-number {
+                text-align: center;
+                min-width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">PERMOHONAN SKK KONSTRUKSI</h1>
+        
+        <h2 class="section-title">Pendaftaran SKK</h2>
+        
+        <form id="skkForm">
+            <div class="form-group">
+                <label for="jenjang-skk" class="required">
+                    Jenjang SKK
+                </label>
+                <select id="jenjang-skk" name="jenjang-skk" class="form-control" required>
+                    <option value="">Pilih Jenjang SKK</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="klasifikasi" class="required">
+                    Klasifikasi
+                </label>
+                <select id="klasifikasi" name="klasifikasi" class="form-control" required>
+                    <option value="">Pilih Klasifikasi</option>
+                    <option value="sipil">Sipil</option>
+                    <option value="mekanikal">Mekanikal</option>
+                    <option value="elektrikal">Elektrikal</option>
+                    <option value="tata-lingkungan">Tata Lingkungan</option>
+                    <option value="arsitektur">Arsitektur</option>
+                    <option value="sains-rekayasa-teknik">Sains Rekayasa Teknik</option>
+                    <option value="perencanaan-wilayah-kota">Perencanaan Wilayah dan Kota</option>
+                    <option value="arsitektur-lanskap-iluminasi-interior">Arsitektur Lanskap, Iluminasi dan Design Interior</option>
+                    <option value="manajemen">Manajemen</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="jenis-jabatan" class="required">
+                    Jabatan Kerja
+                </label>
+                <select id="jenis-jabatan" name="jenis-jabatan" class="form-control" required>
+                </select>
+                <p class="info-text">Opsi jabatan kerja yang tertera disaring berdasarkan jenjang pendidikan, jurusan, jenjang SKK, dan klasifikasi SKK yang dipilih.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="memiliki-skk-lain" class="required">
+                    Apakah sudah memiliki SKK sebelumnya?
+                </label>
+                <select id="memiliki-skk-lain" name="memiliki-skk-lain" class="form-control" required>
+                    <option value="">Pilih Sudah/Belum</option>
+                    <option value="sudah">Sudah</option>
+                    <option value="belum">Belum</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="jumlah-skk" class="required">
+                    Jumlah SKK yang sudah dimiliki sebelumnya
+                </label>
+                <select id="jumlah-skk" name="jumlah-skk" class="form-control" disabled required>
+                    <option value="">Pilih Jumlah</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="lebih-dari-5">Lebih dari 5</option>
+                </select>
+            </div>
+
+            <!-- SKK Table - only shown when user already has SKK -->
+            <div id="skk-table-section" style="display: none;">
+                <div class="form-group">
+                    <label class="required">Detail SKK yang Sudah Dimiliki</label>
+                    <div id="skk-simple-table">
+                        <!-- Dynamic rows will be inserted here -->
+                    </div>
+                    <p class="info-text">Isi detail SKK yang sudah Anda miliki sebelumnya</p>
+                </div>
+            </div>
+        </form>
+
+        <div id="validation-warning"></div>
+
+        <div class="form-actions">
+            <button type="button" class="btn btn-outline" onclick="goBack()">
+                Sebelumnya
+            </button>
+            <button type="button" class="btn btn-primary" onclick="goNext()">
+                Selanjutnya
+            </button>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div id="errorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Perhatian</div>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body" id="errorMessage">
+                <!-- Error message will be inserted here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="confirmError">Mengerti</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Berhasil</div>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body" id="successMessage">
+                Data berhasil disimpan! Melanjutkan ke halaman berikutnya...
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="confirmSuccess">Lanjutkan</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    let dummyData = {};
+
+    // Load dummy data
+    async function loadDummyData() {
+        try {
+            const response = await fetch('./skk-filters.json');
+            dummyData = await response.json();
+            loadSavedData();
+        } catch (error) {
+            console.error('Error loading dummy data:', error);
+            // Fallback dummy data
+            dummyData = {
+                classifications: {
+                    "arsitektur": "Arsitektur",
+                    "sains-rekayasa-teknik": "Sains Rekayasa Teknik",
+                    "sipil": "Sipil",
+                    "mekanikal": "Mekanikal"
+                },
+                jobPositions: {},
+                levelRequirements: {}
+            };
+            loadSavedData();
+        }
+    }
+
+    // Get available SKK levels based on page1 data (NON-cascading)
+function getAvailableSkkLevels(page1Data) {
+    if (!page1Data || !dummyData.levelRequirements) return [];
+    
+    const userEducation = page1Data.pendidikan;
+    const userExperience = parseInt(page1Data.pengalaman) || 0;
+    const qualifiedLevels = [];
+    
+    // Iterasi melalui semua jenjang untuk menemukan semua yang cocok
+    const levels = Object.keys(dummyData.levelRequirements).map(l => parseInt(l));
+    
+    for (const level of levels) {
+        const requirements = dummyData.levelRequirements[level.toString()];
+        
+        // Cek apakah ada syarat di level ini yang cocok dengan pendidikan dan pengalaman user
+        const meetsRequirement = requirements.some(req => {
+            return req.education.includes(userEducation) && 
+                   userExperience >= req.minExperienceMonths;
+        });
+        
+        // Jika cocok, tambahkan jenjang ini ke dalam daftar
+        if (meetsRequirement) {
+            qualifiedLevels.push(level.toString());
+        }
+    }
+    
+    // Mengurutkan hasilnya dari kecil ke besar sebelum ditampilkan
+    return qualifiedLevels.sort((a, b) => parseInt(a) - parseInt(b));
+}
+
+    // Populate SKK level options based on page1 data (Updated for new logic)
+function populateSkkLevelOptions(page1Data) {
+    const jenjangSelect = document.getElementById('jenjang-skk');
+    jenjangSelect.innerHTML = '<option value="">Pilih Jenjang SKK</option>';
+    
+    const availableLevels = getAvailableSkkLevels(page1Data);
+    
+    if (availableLevels.length > 0) {
+        // Langsung tampilkan jenjang yang tersedia
+        availableLevels.forEach(level => {
+            const option = document.createElement('option');
+            option.value = level;
+            option.textContent = `Jenjang ${level}`;
+            jenjangSelect.appendChild(option);
+        });
+    } else {
+        // Jika tidak ada yang cocok sama sekali
+        const option = document.createElement('option');
+        option.value = "";
+        option.textContent = "Tidak ada jenjang yang memenuhi syarat";
+        option.disabled = true;
+        jenjangSelect.appendChild(option);
+    }
+}
+    // Populate classification options
+    function populateClassificationOptions() {
+        const klasifikasiSelect = document.getElementById('klasifikasi');
+        klasifikasiSelect.innerHTML = '<option value="">Pilih Klasifikasi</option>';
+        
+        if (dummyData.classifications) {
+            Object.entries(dummyData.classifications).forEach(([key, value]) => {
+                const option = document.createElement('option');
+                option.value = key;
+                option.textContent = value;
+                klasifikasiSelect.appendChild(option);
+            });
+        }
+    }
+
+    // Get user's program study category
+function getUserProgramCategory(page1Data, selectedClassification = null) {
+    if (!page1Data || !page1Data['program-studi']) return null;
+    
+    const userProgram = page1Data['program-studi'];
+    
+    // Mapping klasifikasi ke kategori program
+    const classificationToCategory = {
+        'mekanikal': 'mekanikal',
+        'tata-lingkungan': 'lingkungan',
+        'sipil': 'konstruksi',
+        'elektrikal': 'mekanikal', 
+        'arsitektur': 'arsitektur',
+        'sains-rekayasa-teknik': 'konstruksi',
+        'perencanaan-wilayah-kota': 'perencanaan',
+        'arsitektur-lanskap-iluminasi-interior': 'lanskap-iluminasi-interior',
+        'manajemen': 'konstruksi'
+    };
+    
+    // Jika ada klasifikasi yang dipilih, prioritaskan kategori yang sesuai
+    if (selectedClassification && classificationToCategory[selectedClassification]) {
+        const priorityCategory = classificationToCategory[selectedClassification];
+        
+        if (dummyData.programStudies[priorityCategory]) {
+            const matchesPriority = dummyData.programStudies[priorityCategory].some(program => 
+                userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+            );
+            if (matchesPriority) return priorityCategory;
+        }
+    }
+    
+    // Fallback ke pengecekan normal jika tidak match dengan prioritas
+    // Check if it's architecture related
+    if (dummyData.programStudies.arsitektur) {
+        const isArchitecture = dummyData.programStudies.arsitektur.some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isArchitecture) return 'arsitektur';
+    }
+    
+    // Check if it's environment related
+    if (dummyData.programStudies.lingkungan) {
+        const isEnvironment = dummyData.programStudies.lingkungan.some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isEnvironment) return 'lingkungan';
+    }
+    
+    // Check if it's construction related
+    if (dummyData.programStudies.konstruksi) {
+        const isConstruction = dummyData.programStudies.konstruksi.some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isConstruction) return 'konstruksi';
+    }
+    
+    // Check if it's mechanical related
+    if (dummyData.programStudies.mekanikal) {
+        const isMechanical = dummyData.programStudies.mekanikal.some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isMechanical) return 'mekanikal';
+    }
+    
+    // Check if it's planning related
+    if (dummyData.programStudies.perencanaan) {
+        const isPlanning = dummyData.programStudies.perencanaan.some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isPlanning) return 'perencanaan';
+    }
+    
+    // Check if it's landscape/illumination/interior related
+    if (dummyData.programStudies['lanskap-iluminasi-interior']) {
+        const isLandscapeEtc = dummyData.programStudies['lanskap-iluminasi-interior'].some(program => 
+            userProgram.includes(program.toLowerCase().replace(/\s+/g, '-'))
+        );
+        if (isLandscapeEtc) return 'lanskap-iluminasi-interior';
+    }
+    
+    return 'semua'; // Default to all programs
+}
+
+    // Update jenis jabatan options based on jenjang SKK, klasifikasi, and user's program
+function updateJenisJabatan() {
+    const jenisJabatan = document.getElementById('jenis-jabatan');
+    const selectedJenjang = document.getElementById('jenjang-skk').value;
+    const selectedKlasifikasi = document.getElementById('klasifikasi').value;
+    
+    // Reset jenis jabatan options
+    jenisJabatan.innerHTML = '<option value="">Pilih Jenis Jabatan</option>';
+    
+    if (!selectedJenjang || !selectedKlasifikasi || !dummyData.jobPositions) {
+        return;
+    }
+    
+    // Get user's program category from page1 data
+    const savedData = localStorage.getItem('skk-form-data');
+    let userProgramCategory = 'semua';
+    if (savedData) {
+        try {
+            const allData = JSON.parse(savedData);
+            if (allData.page1) {
+                userProgramCategory = getUserProgramCategory(allData.page1, selectedKlasifikasi);
+            }
+        } catch (error) {
+            console.error('Error getting user program category:', error);
+        }
+    }
+    
+    const klasifikasiJobs = dummyData.jobPositions[selectedKlasifikasi];
+    if (!klasifikasiJobs || !klasifikasiJobs[selectedJenjang]) {
+        return;
+    }
+    
+    const availableJobs = klasifikasiJobs[selectedJenjang];
+    
+    availableJobs.forEach(job => {
+        // Check if user's program matches job requirements
+        const meetsRequirement = job.requiredPrograms.includes(userProgramCategory) || 
+                                job.requiredPrograms.includes('semua');
+        
+        if (meetsRequirement) {
+            const optionElement = document.createElement('option');
+            optionElement.value = job.id;
+            optionElement.textContent = job.name;
+            if (job.additionalRequirement) {
+                optionElement.textContent += ` (${job.additionalRequirement})`;
+            }
+            jenisJabatan.appendChild(optionElement);
+        }
+    });
+    
+    if (jenisJabatan.children.length === 1) {
+        const option = document.createElement('option');
+        option.value = "";
+        option.textContent = "Tidak ada jabatan yang memenuhi syarat";
+        option.disabled = true;
+        jenisJabatan.appendChild(option);
+    }
+}
+
+    // Load saved data from previous pages
+    function loadSavedData() {
+        const savedData = localStorage.getItem('skk-form-data');
+        if (savedData) {
+            try {
+                const allData = JSON.parse(savedData);
+                
+                // Check if we have page 1 data
+                if (!allData.page1) {
+                    alert('Data dari halaman sebelumnya tidak ditemukan. Silakan isi halaman 1 terlebih dahulu.');
+                    window.location.href = 'page1.html';
+                    return;
+                }
+                
+                // Populate options based on page1 data
+                populateSkkLevelOptions(allData.page1);
+                populateClassificationOptions();
+                
+                // Load page 2 data if exists
+                if (allData.page2) {
+                    const data = allData.page2;
+                    
+                    // Fill form fields
+                    Object.entries(data).forEach(([key, value]) => {
+                        const element = document.getElementById(key);
+                        if (element) {
+                            element.value = value;
+                            
+                            // Trigger change events for dependent fields
+                            if (key === 'memiliki-skk-lain') {
+                                handleMemilikiSkkLainChange();
+                            }
+                            if (key === 'jumlah-skk') {
+                                handleJumlahSkkChange();
+                            }
+                        }
+                    });
+                    
+                    // Load table data if exists
+                    if (data.skkTableData) {
+                        loadSkkTableData(data.skkTableData);
+                    }
+                }
+                
+                // Update jabatan options after loading data
+                updateJenisJabatan();
+                
+            } catch (error) {
+                console.error('Error loading saved data:', error);
+            }
+        } else {
+            alert('Data dari halaman sebelumnya tidak ditemukan. Silakan isi halaman 1 terlebih dahulu.');
+            window.location.href = 'page1.html';
+        }
+    }
+
+    // Update jenis jabatan based on page 1 data
+    function updateJenisJabatanFromPage1Data(page1Data) {
+        if (page1Data && page1Data.pendidikan && page1Data['program-studi']) {
+            // Auto-suggest klasifikasi based on program studi
+            const programStudi = page1Data['program-studi'];
+            const klasifikasiSelect = document.getElementById('klasifikasi');
+            
+            if (programStudi.includes('lingkungan')) {
+                klasifikasiSelect.value = 'tata-lingkungan';
+            } 
+            if (programStudi.includes('arsitektur')) {
+                klasifikasiSelect.value = 'arsitektur';
+            } 
+            if (programStudi.includes('mesin')) {
+                klasifikasiSelect.value = 'mekanikal';
+            } 
+            if (programStudi.includes('sipil')) {
+                klasifikasiSelect.value = 'sipil';
+            }
+            
+            // Trigger update of jenis jabatan
+            updateJenisJabatan();
+        }
+    }
+
+    // Save form data to localStorage
+    function saveFormData() {
+        const formData = new FormData(document.getElementById('skkForm'));
+        const data = Object.fromEntries(formData);
+        
+        // Save table data if exists
+        const tableData = getSkkTableData();
+        if (tableData.length > 0) {
+            data.skkTableData = tableData;
+        }
+        
+        // Get existing data
+        let allData = JSON.parse(localStorage.getItem('skk-form-data') || '{}');
+        
+        // Update with page 2 data
+        allData.page2 = data;
+        allData.lastPage = 2;
+        
+        localStorage.setItem('skk-form-data', JSON.stringify(allData));
+        return data;
+    }
+
+    // Get SKK table data
+    function getSkkTableData() {
+        const tableInputs = document.querySelectorAll('.table-input');
+        const tableData = [];
+        
+        for (let i = 0; i < tableInputs.length; i += 2) {
+            if (tableInputs[i] && tableInputs[i + 1]) {
+                tableData.push({
+                    kualifikasi: tableInputs[i].value,
+                    klasifikasi: tableInputs[i + 1].value
+                });
+            }
+        }
+        
+        return tableData;
+    }
+
+    // Load SKK table data
+    function loadSkkTableData(tableData) {
+        if (tableData && tableData.length > 0) {
+            const tableSection = document.getElementById('skk-table-section');
+            tableSection.style.display = 'block';
+            
+            generateSkkTableRows(tableData.length.toString());
+            
+            // Fill table data
+            const tableInputs = document.querySelectorAll('.table-input');
+            tableData.forEach((item, index) => {
+                if (tableInputs[index * 2]) {
+                    tableInputs[index * 2].value = item.kualifikasi;
+                }
+                if (tableInputs[index * 2 + 1]) {
+                    tableInputs[index * 2 + 1].value = item.klasifikasi;
+                }
+            });
+        }
+    }
+
+    function validateSkkLimits(selectedData) {
+    const errors = [];
+    
+    try {
+        // Get all SKK data (existing + new selection)
+        const allSkkData = [];
+        
+        // Add existing SKK data from table
+        const memilikiSkkLain = document.getElementById('memiliki-skk-lain').value;
+        if (memilikiSkkLain === 'sudah') {
+            const tableRows = document.querySelectorAll('.skk-row');
+            tableRows.forEach(row => {
+                const kualifikasiSelect = row.querySelector('select[name^="kualifikasi-"]');
+                const klasifikasiSelect = row.querySelector('select[name^="klasifikasi-"]');
+                
+                if (kualifikasiSelect && klasifikasiSelect && 
+                    kualifikasiSelect.value && klasifikasiSelect.value) {
+                    allSkkData.push({
+                        kualifikasi: kualifikasiSelect.value,
+                        klasifikasi: klasifikasiSelect.value
+                    });
+                }
+            });
+        }
+        
+        // Add new selection
+        const newJenjang = selectedData['jenjang-skk'];
+        const newKlasifikasi = selectedData['klasifikasi'];
+        
+        if (newJenjang && newKlasifikasi) {
+            let qualificationLevel = '';
+            const jenjangNum = parseInt(newJenjang);
+            if (jenjangNum >= 7) {
+                qualificationLevel = 'ahli';
+            } else if (jenjangNum >= 4) {
+                qualificationLevel = 'teknisi';
+            } else {
+                qualificationLevel = 'operator';
+            }
+            
+            allSkkData.push({
+                kualifikasi: qualificationLevel,
+                klasifikasi: newKlasifikasi
+            });
+        }
+        
+        // === Logika validasi jumlah maksimal dan kombinasi SKK===
+        
+        // 1. Validasi Total SKK Maksimal 5
+        if (allSkkData.length > 5) {
+            errors.push(`Total SKK yang dimiliki dan akan didaftarkan tidak boleh lebih dari 5. Saat ini total SKK Anda adalah ${allSkkData.length}.`);
+        }
+
+        // Hitung jumlah SKK per kualifikasi
+        const countByQualification = {
+            ahli: 0,
+            teknisi: 0,
+            operator: 0
+        };
+        
+        const classificationsByQualification = {
+            ahli: new Set(),
+            teknisi: new Set(),
+            operator: new Set()
+        };
+
+        allSkkData.forEach(skk => {
+            let normalizedQualification = skk.kualifikasi.toLowerCase();
+            
+            if (normalizedQualification.includes('teknisi') || normalizedQualification.includes('analis')) {
+                normalizedQualification = 'teknisi';
+            } else if (normalizedQualification.includes('ahli')) {
+                normalizedQualification = 'ahli';
+            } else if (normalizedQualification.includes('operator')) {
+                normalizedQualification = 'operator';
+            }
+            
+            if (countByQualification[normalizedQualification] !== undefined) {
+                countByQualification[normalizedQualification]++;
+                classificationsByQualification[normalizedQualification].add(skk.klasifikasi.toLowerCase());
+            }
+        });
+        
+        // 2. Validasi Batasan Jumlah per Kualifikasi
+        const uniqueAhliClassifications = Array.from(classificationsByQualification.ahli);
+        const uniqueTeknisiClassifications = Array.from(classificationsByQualification.teknisi);
+        const uniqueOperatorClassifications = Array.from(classificationsByQualification.operator);
+        
+        if (uniqueAhliClassifications.length > 2) {
+            errors.push(`Kualifikasi Ahli: Batas maksimal 2 klasifikasi berbeda. Anda memiliki ${uniqueAhliClassifications.length} klasifikasi.`);
+        }
+        
+        if (uniqueTeknisiClassifications.length > 2) {
+            errors.push(`Kualifikasi Teknisi/Analis: Batas maksimal 2 klasifikasi berbeda. Anda memiliki ${uniqueTeknisiClassifications.length} klasifikasi.`);
+        }
+        
+        if (uniqueOperatorClassifications.length > 3) {
+            errors.push(`Kualifikasi Operator: Batas maksimal 3 klasifikasi berbeda. Anda memiliki ${uniqueOperatorClassifications.length} klasifikasi.`);
+        }
+
+    } catch (error) {
+        console.error('Error in validateSkkLimits:', error);
+        errors.push('Terjadi kesalahan dalam validasi SKK. Silakan coba lagi.');
+    }
+    
+    return errors;
+}
+
+
+    function showValidationWarning(errors) {
+        let warningDiv = document.getElementById('validation-warning');
+        
+        if (!warningDiv) {
+            // Create warning div if it doesn't exist
+            warningDiv = document.createElement('div');
+            warningDiv.id = 'validation-warning';
+            warningDiv.style.cssText = `
+                background-color: #fff3cd;
+                border: 1px solid #ffeaa7;
+                border-radius: 8px;
+                padding: 15px;
+                margin: 20px 0;
+                color: #856404;
+                display: none;
+            `;
+            
+            // Insert after the form
+            const form = document.getElementById('skkForm');
+            form.parentNode.insertBefore(warningDiv, form.nextSibling);
+        }
+        
+        if (errors.length > 0) {
+            warningDiv.innerHTML = `
+                <h4 style="margin: 0 0 10px 0; color: #856404;">⚠️ Peringatan Validasi SKK</h4>
+                <ul style="margin: 0; padding-left: 20px;">
+                    ${errors.map(error => `<li>${error}</li>`).join('')}
+                </ul>
+                <p style="margin: 10px 0 0 0; font-weight: bold;">Anda masih bisa melanjutkan, tetapi pastikan data sudah benar.</p>
+            `;
+            warningDiv.style.display = 'block';
+        } else {
+            warningDiv.style.display = 'none';
+        }
+    }
+
+    function checkValidationOnChange() {
+        const form = document.getElementById('skkForm');
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData);
+        
+        // Only validate if we have the key fields
+        if (data['jenjang-skk'] && data['klasifikasi']) {
+            const skkErrors = validateSkkLimits(data);
+            showValidationWarning(skkErrors);
+        }
+    }
+
+    function validateForm() {
+        const form = document.getElementById('skkForm');
+        const errors = [];
+
+        // Get form data
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData);
+
+        // Validate required fields
+        const requiredFields = ['jenjang-skk', 'klasifikasi', 'jenis-jabatan', 'memiliki-skk-lain'];
+        requiredFields.forEach(field => {
+            if (!data[field]) {
+                const label = document.querySelector(`label[for="${field}"]`);
+                const fieldName = label ? label.textContent.replace(' *', '') : field;
+                errors.push(`${fieldName} harus dipilih.`);
+            }
+        });
+
+        // Validate existing SKK table if applicable
+        const memilikiSkkLain = document.getElementById('memiliki-skk-lain').value;
+        if (memilikiSkkLain === 'sudah') {
+            const jumlahSkk = document.getElementById('jumlah-skk').value;
+            if (!jumlahSkk) {
+                errors.push('Jumlah SKK yang sudah dimiliki harus dipilih.');
+            } else {
+                // Validate table rows
+                const tableRows = document.querySelectorAll('.skk-row');
+                let hasEmptyRow = false;
+                
+                tableRows.forEach((row, index) => {
+                    const kualifikasiSelect = row.querySelector('select[name^="kualifikasi-"]');
+                    const klasifikasiSelect = row.querySelector('select[name^="klasifikasi-"]');
+                    
+                    if (!kualifikasiSelect.value || !klasifikasiSelect.value) {
+                        hasEmptyRow = true;
+                    }
+                });
+                
+                if (hasEmptyRow) {
+                    errors.push('Semua baris tabel SKK yang sudah dimiliki harus diisi.');
+                }
+            }
+        }
+
+        return errors;
+    }
+
+        document.getElementById('jenjang-skk').addEventListener('change', checkValidationOnChange);
+        document.getElementById('klasifikasi').addEventListener('change', checkValidationOnChange);
+        
+        // Also check when existing SKK table changes
+        document.addEventListener('change', function(e) {
+            if (e.target.name && (e.target.name.startsWith('kualifikasi-') || e.target.name.startsWith('klasifikasi-'))) {
+                checkValidationOnChange();
+            }
+        });
+
+    // Show error modal
+    function showErrorModal(message) {
+        document.getElementById('errorMessage').textContent = message;
+        document.getElementById('errorModal').style.display = 'block';
+    }
+
+    // Show success modal
+    function showSuccessModal() {
+        document.getElementById('successModal').style.display = 'block';
+    }
+
+    // Navigation functions
+    function goBack() {
+        console.log('Tombol "Sebelumnya" diklik di page2.html'); // Log untuk debugging
+        saveFormData(); // Simpan data saat ini sebelum kembali
+        window.location.href = 'page1.html'; // Navigasi eksplisit ke page1.html
+    }
+
+    function goNext() {
+        const errors = validateForm();
+        
+        if (errors.length > 0) {
+            showErrorModal('Mohon lengkapi data berikut:\n' + errors.join('\n'));
+            return;
+        }
+
+        // Save data and navigate
+        const data = saveFormData();
+        console.log('Page 2 data saved:', data);
+        
+        // Show success modal
+        showSuccessModal();
+    }
+
+    // Handle conditional logic for jumlah-skk field and table
+    function handleMemilikiSkkLainChange() {
+        const memilikiSkkLain = document.getElementById('memiliki-skk-lain');
+        const jumlahSkkField = document.getElementById('jumlah-skk');
+        const tableSection = document.getElementById('skk-table-section');
+        
+        if (memilikiSkkLain.value === 'sudah') {
+            // Enable the field when "Sudah" is selected
+            jumlahSkkField.disabled = false;
+            jumlahSkkField.style.backgroundColor = 'var(--white)';
+            jumlahSkkField.style.color = 'var(--secondary-color)';
+            jumlahSkkField.style.cursor = 'pointer';
+        } else {
+            // Disable and reset the field when "Belum" is selected
+            jumlahSkkField.disabled = true;
+            jumlahSkkField.value = '';
+            jumlahSkkField.style.backgroundColor = 'var(--light-gray)';
+            jumlahSkkField.style.color = 'var(--disabled-gray)';
+            jumlahSkkField.style.cursor = 'not-allowed';
+            
+            // Hide table section
+            tableSection.style.display = 'none';
+            clearSkkTable();
+        }
+    }
+
+    // Handle jumlah-skk change to show/hide table
+    function handleJumlahSkkChange() {
+        const jumlahSkk = document.getElementById('jumlah-skk');
+        const tableSection = document.getElementById('skk-table-section');
+        const selectedValue = jumlahSkk.value;
+        
+        if (selectedValue && selectedValue !== '') {
+            tableSection.style.display = 'block';
+            generateSkkTableRows(selectedValue);
+        } else {
+            tableSection.style.display = 'none';
+            clearSkkTable();
+        }
+    }
+
+    // Function to generate table rows based on selected number
+    function generateSkkTableRows(jumlah) {
+        const tableContainer = document.getElementById('skk-simple-table');
+        clearSkkTable();
+        
+        let rowCount = 0;
+        if (jumlah === 'lebih-dari-5') {
+            rowCount = 6; // Show 6 rows for "lebih dari 5"
+        } else {
+            rowCount = parseInt(jumlah);
+        }
+        
+        for (let i = 1; i <= rowCount; i++) {
+            const row = document.createElement('div');
+            row.className = 'skk-row';
+            row.innerHTML = `
+                <div class="skk-row-number">${i}.</div>
+                <div class="skk-field">
+                    <select name="kualifikasi-${i}" class="form-control table-input" required>
+                        <option value="">Kualifikasi</option>
+                        <option value="ahli">Ahli</option>
+                        <option value="teknisi">Teknisi/Analis</option>
+                        <option value="operator">Operator</option>
+                    </select>
+                </div>
+                <div class="skk-field">
+                    <select name="klasifikasi-${i}" class="form-control table-input" required>
+                        <option value="">Klasifikasi</option>
+                        <option value="sipil">Sipil</option>
+                        <option value="manajemen">Manajemen</option>
+                        <option value="mekanikal">Mekanikal</option>
+                        <option value="tata-lingkungan">Tata Lingkungan</option>
+                        <option value="arsitektur">Arsitektur</option>
+                        <option value="perencanaan-wilayah-kota">Perencanaan Wilayah dan Kota</option>
+                        <option value="arsitektur-lanskap-iluminasi-interior">Arsitektur Lanskap, Iluminasi dan Design Interior</option>
+                        <option value="elektrikal">Elektrikal</option>
+                        <option value="sains-rekayasa-teknik">Sains Rekayasa Teknik</option>
+                    </select>
+                </div>
+            `;
+            tableContainer.appendChild(row);
+        }
+    }
+
+    // Function to clear table
+    function clearSkkTable() {
+        const tableContainer = document.getElementById('skk-simple-table');
+        tableContainer.innerHTML = '';
+    }
+
+    // Event listeners
+    document.getElementById('memiliki-skk-lain').addEventListener('change', handleMemilikiSkkLainChange);
+    document.getElementById('jumlah-skk').addEventListener('change', handleJumlahSkkChange);
+    document.getElementById('jenjang-skk').addEventListener('change', updateJenisJabatan);
+    document.getElementById('klasifikasi').addEventListener('change', updateJenisJabatan);
+
+    // Modal event handlers
+    document.querySelectorAll('.modal-close, .modal').forEach(element => {
+        element.addEventListener('click', function(e) {
+            if (e.target === this || e.target.classList.contains('modal-close')) {
+                this.style.display = 'none';
+            }
+        });
+    });
+
+    document.getElementById('confirmError').addEventListener('click', function() {
+        document.getElementById('errorModal').style.display = 'none';
+    });
+
+    document.getElementById('confirmSuccess').addEventListener('click', function() {
+        document.getElementById('successModal').style.display = 'none';
+        window.location.href = 'page3.html';
+    });
+
+    // Initialize page
+    document.addEventListener('DOMContentLoaded', function() {
+        loadDummyData();
+        
+        // Add input validation feedback
+        const inputs = document.querySelectorAll('.form-control');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.hasAttribute('required') && !this.disabled) {
+                    if (this.value.trim() === '') {
+                        this.classList.add('error-border');
+                        this.classList.remove('success-border');
+                    } else {
+                        this.classList.add('success-border');
+                        this.classList.remove('error-border');
+                    }
+                }
+            });
+
+            input.addEventListener('input', function() {
+                if (this.classList.contains('error-border') && this.value.trim() !== '') {
+                    this.classList.remove('error-border');
+                    this.classList.add('success-border');
+                }
+            });
+        });
+
+        // Initialize the jumlah-skk field as disabled
+        const jumlahSkkField = document.getElementById('jumlah-skk');
+        jumlahSkkField.disabled = true;
+    });
+</script>
+</body>
+</html>

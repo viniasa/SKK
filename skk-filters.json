@@ -1,0 +1,4849 @@
+{
+  "educationLevels": {
+    "s3": "Doktor/Doktor Terapan/Pendidikan Spesialis 2",
+    "s2": "Magister/Magister Terapan/S2/S2 Terapan/Pendidikan Spesialis 1",
+    "pendidikan-profesi": "Pendidikan Profesi",
+    "s1": "S1/S1 Terapan/D4 Terapan",
+    "d4": "D4",
+    "d3": "D3",
+    "d2": "D2",
+    "d1": "D1",
+    "smk-plus": "SMK Plus",
+    "smk": "SMK",
+    "sma": "SMA",
+    "pendidikan-dasar": "Pendidikan Dasar",
+    "non-pendidikan": "Non Pendidikan (Dengan PBK)"
+  },
+  "levelRequirements": {
+    "9": [
+      {
+        "education": [
+          "s3"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "s2"
+        ],
+        "minExperienceMonths": 48
+      },
+      {
+        "education": [
+          "pendidikan-profesi"
+        ],
+        "minExperienceMonths": 84
+      },
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 96
+      }
+    ],
+    "8": [
+      {
+        "education": [
+          "s2"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "pendidikan-profesi"
+        ],
+        "minExperienceMonths": 60
+      },
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 72
+      }
+    ],
+    "7": [
+      {
+        "education": [
+          "pendidikan-profesi"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 0,
+        "special": "Dengan Pemebrian Kompetensi Tambahan untuk Fresh Graduated, masa berlaku SKK = 1 Tahun"
+      },
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 24
+      }
+    ],
+    "6": [
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "d3"
+        ],
+        "minExperienceMonths": 48
+      },
+      {
+        "education": [
+          "d2"
+        ],
+        "minExperienceMonths": 96
+      },
+      {
+        "education": [
+          "d1"
+        ],
+        "minExperienceMonths": 144
+      }
+    ],
+    "5": [
+      {
+        "education": [
+          "s1",
+          "d4"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "d3"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "d2"
+        ],
+        "minExperienceMonths": 48
+      },
+      {
+        "education": [
+          "d1",
+          "smk-plus"
+        ],
+        "minExperienceMonths": 96
+      },
+      {
+        "education": [
+          "smk"
+        ],
+        "minExperienceMonths": 120
+      },
+      {
+        "education": [
+          "sma"
+        ],
+        "minExperienceMonths": 144
+      }
+    ],
+    "4": [
+      {
+        "education": [
+          "d2"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "d1",
+          "smk-plus"
+        ],
+        "minExperienceMonths": 24
+      },
+      {
+        "education": [
+          "smk"
+        ],
+        "minExperienceMonths": 48
+      },
+      {
+        "education": [
+          "sma"
+        ],
+        "minExperienceMonths": 72
+      }
+    ],
+    "3": [
+      {
+        "education": [
+          "d1",
+          "smk-plus"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "smk"
+        ],
+        "minExperienceMonths": 36
+      },
+      {
+        "education": [
+          "sma"
+        ],
+        "minExperienceMonths": 48
+      },
+      {
+        "education": [
+          "pendidikan-dasar"
+        ],
+        "minExperienceMonths": 60
+      }
+    ],
+    "2": [
+      {
+        "education": [
+          "smk"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "sma"
+        ],
+        "minExperienceMonths": 12
+      },
+      {
+        "education": [
+          "pendidikan-dasar"
+        ],
+        "minExperienceMonths": 24
+      }
+    ],
+    "1": [
+      {
+        "education": [
+          "pendidikan-dasar"
+        ],
+        "minExperienceMonths": 0
+      },
+      {
+        "education": [
+          "non-pendidikan"
+        ],
+        "minExperienceMonths": 24
+      }
+    ]
+  },
+  "programStudies": {
+    "arsitektur": [
+      "Arsitektur",
+      "Teknik Arsitektur",
+      "Pendidikan Arsitektur",
+      "Pendidikan Teknik Arsitektur"
+    ],
+    "konstruksi": [
+      "Teknik Sipil",
+      "Teknik Mesin",
+      "Teknik Elektro",
+      "Teknik Lingkungan",
+      "Teknik Industri",
+      "Manajemen Konstruksi",
+      "Perencanaan Wilayah dan Kota",
+      "Teknik Gambar Bangunan",
+      "Teknik Konstruksi Batu Beton",
+      "Teknik Konstruksi Kayu",
+      "Teknik Survei Pemetaan",
+      "Teknik Geodesi",
+      "Teknik Geologi",
+      "Teknik Pengairan",
+      "Teknik Kimia",
+      "Teknik Penyehatan",
+      "Pendidikan Teknik Sipil",
+      "Pendidikan Teknik Bangunan",
+      "Teknik Metalurgi",
+      "Teknik Metalurgi dan Material",
+      "Teknik Transportasi",
+      "Teknik Kelautan",
+      "Teknik Geomatika",
+      "Teknik Pertambangan",
+      "Geofisika",
+      "Geoscience",
+      "Geoteknik",
+      "Teknik Jalan dan Jembatan"
+    ],
+    "mekanikal": [
+      "Teknik Mesin",
+      "Teknik Fisika",
+      "Teknik Lingkungan",
+      "Teknik Penyehatan",
+      "Teknik Sipil",
+      "Teknik Elektro",
+      "Teknik Kimia",
+      "Pendidikan Teknik Mesin",
+      "Pendidikan Teknik Elektro"
+    ],
+    "perencanaan": [
+      "Perencanaan Wilayah dan Kota",
+      "Planologi",
+      "Urban Planning",
+      "Regional Planning",
+      "Urban Design",
+      "Ekonomi Pembangunan",
+      "Geografi",
+      "Pembangunan Wilayah",
+      "Studi Lingkungan dan Perkotaan",
+      "Pembangunan Sosial",
+      "Studi Ilmu Pemerintahan",
+      "Geografi Lingkungan",
+      "Kartografi dan Penginderaan Jauh"
+    ],
+    "lanskap-iluminasi-interior": [
+      "Arsitektur Lanskap",
+      "Desain Interior",
+      "Teknik Fisika",
+      "Teknik Informatika",
+      "Teknik Kimia",
+      "Desain Komunikasi Visual",
+      "Pertanian",
+      "Hortikultura",
+      "Ilmu komputer atau Informatika",
+      "Sistem Informasi",
+      "Sistem nformasi Manajemen"
+    ],
+    "lingkungan": [
+      "Teknik Lingkungan",
+      "Teknik Penyehatan",
+      "Teknik Kimia",
+      "Teknik Sipil",
+      "Teknik Mesin",
+      "Teknik Pengairan",
+      "Ilmu Lingkungan"
+    ],
+    "hukum": [
+      "Hukum",
+      "Ilmu Hukum",
+      "Hukum Bisnis",
+      "Hukum Kontrak",
+      "Administrasi Publik",
+      "Administrasi Bisnis"
+    ],
+    "manajemen-ekonomi": [
+      "Manajemen",
+      "Ekonomi",
+      "Ekonomi Keuangan dan Perbankan",
+      "Ekonomi Pembangunan",
+      "Kesejahteraan Sosial",
+      "Sosiologi"
+    ],
+    "pendidikan": [
+      "Ilmu Pendidikan"
+    ],
+    "semua": [
+      "Semua Program Studi"
+    ]
+  },
+  "classifications": {
+    "arsitektur": "Arsitektur",
+    "sains-rekayasa-teknik": "Sains Rekayasa Teknik",
+    "sipil": "Sipil",
+    "mekanikal": "Mekanikal",
+    "elektrikal": "Elektrikal",
+    "tata-lingkungan": "Tata Lingkungan",
+    "perencanaan-wilayah-kota": "Perencanaan Wilayah dan Kota",
+    "arsitektur-lanskap-iluminasi-interior": "Arsitektur Lanskap, Iluminasi dan Design Interior",
+    "manajemen": "Manajemen"
+  },
+  "jobPositions": {
+    "arsitektur": {
+      "9": [
+        {
+          "id": "arsitek-utama",
+          "name": "Arsitek Utama",
+          "requiredPrograms": [
+            "arsitektur"
+          ],
+          "additionalRequirement": "STRA"
+        }
+      ],
+      "8": [
+        {
+          "id": "arsitek-madya",
+          "name": "Arsitek Madya",
+          "requiredPrograms": [
+            "arsitektur"
+          ],
+          "additionalRequirement": "STRA"
+        }
+      ],
+      "7": [
+        {
+          "id": "asisten-arsitek",
+          "name": "Asisten Arsitek",
+          "requiredPrograms": [
+            "arsitektur"
+          ],
+          "additionalRequirement": "PPAR"
+        }
+      ],
+      "6": [
+        {
+          "id": "asisten-pemula-arsitek",
+          "name": "Asisten Pemula Arsitek",
+          "requiredPrograms": [
+            "arsitektur"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "4": [
+        {
+          "id": "juru-gambar-arsitektur-muda",
+          "name": "Juru Gambar Arsitektur Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "juru-gambar-arsitektur-level-3",
+          "name": "Juru Gambar Arsitektur Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "juru-gambar-arsitektur-level-2",
+          "name": "Juru Gambar Arsitektur Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "sains-rekayasa-teknik": {
+      "8": [
+        {
+          "id": "manager-bim-madya",
+          "name": "Manager BIM Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "7": [
+        {
+          "id": "manager-bim-muda",
+          "name": "Manager BIM Muda",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "6": [
+        {
+          "id": "koordinator-bim",
+          "name": "Koordinator BIM",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "5": [
+        {
+          "id": "modeller-bim-madya",
+          "name": "Modeller BIM Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "4": [
+        {
+          "id": "modeller-bim-muda",
+          "name": "Modeller BIM Muda",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "juru-gambar-bim",
+          "name": "Juru Gambar BIM",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "juru-gambar-bim-level-2",
+          "name": "Juru Gambar BIM Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "sipil": {
+      "9": [
+        {
+          "id": "ahli-utama-teknik-sipil",
+          "name": "Ahli Utama Teknik Sipil",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-material-jalan",
+          "name": "Ahli Material Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Metalurgi/Teknik Metalurgi dan Material"
+        },
+        {
+          "id": "ahli-utama-teknik-jalan",
+          "name": "Ahli Utama Teknik Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-keselamatan-jalan",
+          "name": "Ahli Keselamatan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "ahli-pemeliharaan-jalan-dan-jembatan",
+          "name": "Ahli Pemeliharaan Jalan dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-utama-teknik-jembatan",
+          "name": "Ahli Utama Teknik Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-perencanaan-jembatan-rangka-baja",
+          "name": "Ahli Perencanaan Jembatan Rangka Baja",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-rehabilitasi-jembatan",
+          "name": "Ahli Rehabilitasi Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-penilai-kegagalan-bangunan-jalan-layang-dan-jembatan",
+          "name": "Ahli Penilai Kegagalan Bangunan Jalan Layang dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-perencanaan-terowongan-jalan",
+          "name": "Ahli Perencanaan Terowongan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik/Teknik Geodesi/Teknik Geomatika/Teknik Pertambangan/Geofisika/Geoscience"
+        },
+        {
+          "id": "ahli-teknik-bendungan-besar",
+          "name": "Ahli Teknik Bendungan Besar",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Lanskap/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-operasi-pemeliharaan-bendungan-tipe-urukan",
+          "name": "Ahli Operasi dan Pemeliharaan Bendungan Tipe Urukan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-teknik-bangunan-gedung",
+          "name": "Ahli Teknik Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-madya-rekayasa-konstruksi-bangunan-gedung-utama",
+          "name": "Ahli Rekayasa Konstruksi Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-perawatan-bangunan-gedung-utama",
+          "name": "Ahli Perawatan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-penilai-kelaikan-bangunan-gedung-aspek-arsitektur-dan-tata-ruang-luar",
+          "name": "Ahli Penilai Kelaikan Bangunan Gedung (Aspek Arsitektur dan Tata Ruang Luar)",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-pemeriksa-kelaikan-fungsi-struktur-bangunan-gedung",
+          "name": "Ahli Pemeriksa Kelaikan Fungsi Struktur Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-penilai-bangunan-hijau-utama",
+          "name": "Ahli Penilai Bangunan Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-penilai-kegagalan-bangunan-gedung",
+          "name": "Ahli Penilai Kegagalan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-utama-bangunan-gedung-hijau",
+          "name": "Ahli Utama Bangunan Gedung Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-teknik-perencana-bendungan-utama",
+          "name": "Ahli Teknik Perencana Bendungan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-teknik-perencanaan-irigasi-rawa-utama",
+          "name": "Ahli Teknik Perencanaan Irigasi Rawa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-perencanaan-operasi-dan-pemeliharaan-jaringan-irigasi-utama",
+          "name": "Ahli Perencanaan Operasi dan Pemeliharaan Jaringan Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-teknik-rawa-utama",
+          "name": "Ahli Teknik Rawa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-perencanaan-pengamanan-pantai-utama",
+          "name": "Ahli Perencanaan Pengamanan Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-teknik-pantai-utama",
+          "name": "Ahli Teknik Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-perencanaan-operasi-dan-pemeliharaan-prasarana-sungai-serta-pemeliharaan-sungai-utama",
+          "name": "Ahli Perencanaan Operasi dan Pemeliharaan Prasarana Sungai Serta Pemeliharaan Sungai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-utama-hidrologi",
+          "name": "Ahli Utama Hidrologi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-utama-bidang-keahlian-teknik-sumber-daya-air",
+          "name": "Ahli Utama Bidang Keahlian Teknik Sumber Daya Air",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-hidrolika-utama",
+          "name": "Ahli Hidrolika",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-penilai-kegagalan-bangunan-sumber-daya-air-sda-utama",
+          "name": "Ahli Penilai Kegagalan Bangunan Sumber Daya Air (SDA)",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-perencanaan-jaringan-drainase-utama",
+          "name": "Ahli Perencanaan Jaringan Drainase",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-geoteknik-utama",
+          "name": "Ahli Geoteknik",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi"
+        },
+        {
+          "id": "ahli-utama-perencana-pondasi",
+          "name": "Ahli Utama Perencana Pondasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "ahli-geologi-pekerjaan-konstruksi-utama",
+          "name": "Ahli Geologi Pekerjaan Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "ahli-geodesi-dan-bangunan-gedung",
+          "name": "Ahli Geodesi Dan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Teknik Sipil"
+        },
+        {
+          "id": "ahli-geodesi-untuk-perencanaan-teknis-jalan-dan-jembatan",
+          "name": "Ahli Geodesi Untuk Perencanaan Teknis Jalan dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Teknik Sipil"
+        },
+        {
+          "id": "ahli-utama-survei-terestris",
+          "name": "Ahli Utama Survei Terestris",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Teknik Sipil/Geografi"
+        },
+        {
+          "id": "ahli-utama-kewilayahan",
+          "name": "Ahli Utama Kewilayahan",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Geografi/Geografi Lingkungan/Pembangunan Wilayah/Ilmu lingkungan"
+        },
+        {
+          "id": "ahli-teknik-dermaga-utama",
+          "name": "Ahli Teknik Dermaga",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-pelaksanaan-pembongkaran-bangunan-utama",
+          "name": "Ahli Pelaksanaan Pembongkaran Bangunan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Pertambangan"
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-teknik-sipil",
+          "name": "Ahli Madya Teknik Sipil",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-material-jalan",
+          "name": "Ahli Madya Material Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Metalurgi/Teknik Metalurgi dan Material"
+        },
+        {
+          "id": "ahli-madya-teknik-jalan",
+          "name": "Ahli Madya Teknik Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-keselamatan-jalan",
+          "name": "Ahli Madya Keselamatan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "ahli-madya-pemeliharaan-jalan-dan-jembatan",
+          "name": "Ahli Madya Pemeliharaan Jalan Dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-teknik-jembatan",
+          "name": "Ahli Madya Teknik Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-perencanaan-jembatan-rangka-baja",
+          "name": "Ahli Madya Perencanaan Jembatan Rangka Baja",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-rehabilitasi-jembatan",
+          "name": "Ahli Madya Rehabilitasi Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-penilai-kegagalan-bangunan-jalan-layang-dan-jembatan",
+          "name": "Ahli Madya Penilai Kegagalan Bangunan Jalan Layang dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-perencanaan-terowongan-jalan",
+          "name": "Ahli Madya Perencanaan Terowongan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik/Teknik Geodesi/Teknik Geomatika/Teknik Pertambangan/Geofisika/Geoscience"
+        },
+        {
+          "id": "ahli-madya-pengawas-pelaksanaan-konstruksi-bangunan-sipil-pembangkit-listrik-tenaga-mini-hidro",
+          "name": "Ahli Madya Pengawas Pelaksanaan Konstruksi Bangunan Sipil Pembangkit Listrik Tenaga Mini Hidro",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-madya-teknik-perencana-bendungan",
+          "name": "Ahli Madya Teknik Perencana Bendungan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-madya-teknik-bangunan-gedung",
+          "name": "Ahli Madya Teknik Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-madya-rekayasa-konstruksi-bangunan-gedung",
+          "name": "Ahli Madya Rekayasa Konstruksi Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-madya-perawatan-bangunan-gedung",
+          "name": "Ahli madya Perawatan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-madya-penilai-bangunan-hijau",
+          "name": "Ahli Madya Penilai Bangunan Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-madya-bangunan-gedung-hijau",
+          "name": "Ahli Madya Bangunan Gedung Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-madya-penilai-kegagalan-bangunan-gedung",
+          "name": "Ahli Madya Penilai Kegagalan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-madya-teknik-bendungan-besar",
+          "name": "Ahli Madya Teknik Bendungan Besar",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Lanskap/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-madya-operasi-dan-pemeliharaan-bendungan-tipe-urukan",
+          "name": "Ahli Madya Operasi dan Pemeliharaan Bendungan Tipe Urukan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-madya-teknik-perencanaan-irigasi-rawa",
+          "name": "Ahli Madya Teknik Perencanaan Irigasi Rawa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-perencanaan-operasi-dan-pemeliharaan-jaringan-irigasi",
+          "name": "Ahli Madya Perencanaan Operasi dan Pemeliharaan Jaringan Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-teknik-rawa",
+          "name": "Ahli Madya Teknik Rawa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-perencanaan-pengamanan-pantai",
+          "name": "Ahli Madya Perencanaan Pengamanan Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-madya-teknik-pantai",
+          "name": "Ahli Madya Teknik Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-madya-perencanaan-operasi-dan-pemeliharaan-prasarana-sungai-serta-pemeliharaan-sungai",
+          "name": "Ahli Madya Perencanaan Operasi dan Pemeliharaan Prasarana Sungai Serta Pemeliharaan Sungai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-hidrologi",
+          "name": "Ahli Madya Hidrologi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-bidang-keahlian-teknik-sumber-daya-air",
+          "name": "Ahli Madya Bidang Keahlian Teknik Sumber Daya Air",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-hidrolika",
+          "name": "Ahli Madya Hidrolika",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-penilai-kegagalan-bangunan-sumber-daya-air-sda",
+          "name": "Ahli Madya Penilai Kegagalan Bangunan Sumber Daya Air (SDA)",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-teknik-bangunan-air-limbah-spald",
+          "name": "Ahli Madya Teknik Bangunan Air Limbah (SPALD)",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan"
+        },
+        {
+          "id": "ahli-madya-teknik-bangunan-persampahan-tpa",
+          "name": "Ahli Madya Teknik Bangunan Persampahan (TPA)",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "arsitektur-lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Arsitek Lanskap"
+        },
+        {
+          "id": "ahli-madya-perencanaan-jaringan-drainase",
+          "name": "Ahli Madya Perencanaan Jaringan Drainase",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-madya-geoteknik",
+          "name": "Ahli Madya Geoteknik",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi"
+        },
+        {
+          "id": "ahli-madya-perencana-pondasi",
+          "name": "Ahli Madya Perencana Pondasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "ahli-madya-geologi-pekerjaan-konstruksi",
+          "name": "Ahli Madya Geologi Pekerjaan Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "ahli-madya-survei-terestris",
+          "name": "Ahli Madya Survei Terestris",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Teknik Sipil/Geografi"
+        },
+        {
+          "id": "ahli-madya-hidrografi-lepas-pantai",
+          "name": "Ahli Madya Hidrografi Lepas Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika"
+        },
+        {
+          "id": "ahli-madya-kewilayahan",
+          "name": "Ahli Madya Kewilayahan",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Geografi/Geografi Lingkungan/Pembangunan Wilayah/Ilmu lingkungan"
+        },
+        {
+          "id": "ahli-madya-sistem-informasi-geografis",
+          "name": "Ahli Madya Sistem Informasi Geografis",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Geografi/Kartografi dan Penginderaan jauh/Teknik Sipil"
+        },
+        {
+          "id": "ahli-madya-perencana-struktur-jalan-rel",
+          "name": "Ahli Madya Perencana Struktur Jalan Rel",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "ahli-madya-teknik-dermaga",
+          "name": "Ahli Madya Teknik Dermaga",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-madya-pelaksanaan-pembongkaran-bangunan",
+          "name": "Ahli Madya Pelaksanaan Pembongkaran Bangunan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Pertambangan"
+        },
+        {
+          "id": "ahli-madya-grouting",
+          "name": "Ahli Madya Grouting",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Material/Teknik Mesin"
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-teknik-sipil",
+          "name": "Ahli Muda Teknik Sipil",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-material-jalan",
+          "name": "Ahli Muda Material Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Metalurgi/Teknik Metalurgi dan Material"
+        },
+        {
+          "id": "ahli-muda-teknik-jalan",
+          "name": "Ahli Muda Teknik Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "manajer-pelaksanaan-pekerjaan-jalan-jembatan",
+          "name": "Manajer Pelaksanaan Pekerjaan Jalan/Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-muda-keselamatan-jalan",
+          "name": "Ahli Muda Keselamatan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "ahli-muda-pemeliharaan-jalan-dan-jembatan",
+          "name": "Ahli Muda Pemeliharaan Jalan Dan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pengawasan-teknis-jalan",
+          "name": "Pengawasan Teknis Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur/Teknik Lingkungan/Teknik Geodesi/Planologi/Teknik Kelautan/Perencanaan Wilayah dan Kota/Teknik Geologi/Teknik Material/Teknik Transportasi/Teknik Mesin"
+        },
+        {
+          "id": "ahli-muda-teknik-jembatan",
+          "name": "Ahli Muda Teknik Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-muda-perencanaan-jembatan-rangka-baja",
+          "name": "Ahli Muda Perencanaan Jembatan Rangka Baja",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pengendali-pelaksanaan-pekerjaan-jembatan",
+          "name": "Pengendali Pelaksanaan Pekerjaan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil, Teknik Geodesi, Teknik Geologi"
+        },
+        {
+          "id": "pemeriksaan-jembatan",
+          "name": "Pemeriksaan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Jalan dan Jembatan/Teknik Sipil/Teknik Geologi/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-muda-teknik-perencana-bendungan",
+          "name": "Ahli Muda Teknik Perencana Bendungan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-muda-teknik-bangunan-gedung",
+          "name": "Ahli Muda Teknik Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektural/Teknik Arsitektur/Sarjana Pend. Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "ahli-muda-perencana-beton-pracetak-untuk-struktur-bangunan-gedung",
+          "name": "Ahli Muda Perencana Beton Pracetak Untuk Struktur Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "ahli-muda-perawatan-bangunan-gedung",
+          "name": "Ahli Muda Perawatan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "manajer-pengelolaan-bangunan-gedung",
+          "name": "Manajer pengelolaan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-muda-penilai-bangunan-hijau",
+          "name": "Ahli Muda Penilai Bangunan Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "pengelola-teknis-pembangunan-bangunan-gedung-negara",
+          "name": "Pengelola Teknis Pembangunan Bangunan Gedung Negara",
+          "requiredPrograms": [
+            "konstruksi",
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Arsitektur/Teknik Arsitektur/Teknik Sipil/Teknik Mesin/Teknik Fisika"
+        },
+        {
+          "id": "ahli-muda-pengelola-rumah-susun",
+          "name": "Ahli Muda Pengelola Rumah Susun",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur",
+            "perencanaan",
+            "hukum",
+            "manajemen-ekonomi",
+            "lanskap-iluminasi-interior",
+            "pendidikan"
+          ],
+          "additionalRequirement": "Beragam Jurusan"
+        },
+        {
+          "id": "ahli-muda-bangunan-gedung-hijau",
+          "name": "Ahli Muda Bangunan Gedung Hijau",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "ahli-muda-rehabilitasi-jembatan",
+          "name": "Ahli Muda Rehabilitasi Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "ahli-muda-teknik-bendungan-besar",
+          "name": "Ahli Muda Teknik Bendungan Besar",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Lanskap/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "ahli-muda-perencana-irigasi",
+          "name": "Ahli Muda Perencana Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-perencanaan-operasi-dan-pemeliharaan-jaringan-irigasi",
+          "name": "Ahli Muda Perencanaan Operasi dan Pemeliharaan Jaringan Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-teknik-rawa",
+          "name": "Ahli Muda Teknik Rawa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-teknik-pantai",
+          "name": "Ahli Muda Teknik Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-muda-perencanaan-operasi-dan-pemeliharaan-prasarana-sungai-serta-pemeliharaan-sungai",
+          "name": "Ahli Muda Perencanaan Operasi dan Pemeliharaan Prasarana Sungai Serta Pemeliharaan Sungai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-hidrologi",
+          "name": "Ahli Muda Hidrologi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-bidang-keahlian-teknik-sumber-daya-air",
+          "name": "Ahli Muda Bidang Keahlian Teknik Sumber Daya Air",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "ahli-muda-hidrolika",
+          "name": "Ahli Muda Hidrolika",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "pelaksana-konstruksi-bangunan-unit-produksi-spam",
+          "name": "Pelaksana Konstruksi Bangunan Unit Produksi SPAM",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan"
+        },
+        {
+          "id": "ahli-muda-teknik-bangunan-air-limbah-spald",
+          "name": "Ahli Muda Teknik Bangunan Air Limbah (SPALD)",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan"
+        },
+        {
+          "id": "ahli-muda-teknik-bangunan-persampahan-tpa",
+          "name": "Ahli Muda Teknik Bangunan Persampahan (TPA)",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "arsitektur-lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Arsitek Lanskap"
+        },
+        {
+          "id": "ahli-muda-perencanaan-jaringan-drainase",
+          "name": "Ahli Muda Perencanaan Jaringan Drainase",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Sarjana Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "ahli-muda-geoteknik",
+          "name": "Ahli Muda Geoteknik",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi"
+        },
+        {
+          "id": "ahli-muda-perencana-pondasi",
+          "name": "Ahli Muda Perencana Pondasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "ahli-muda-pengukuran-jalan",
+          "name": "Ahli Muda Pengukuran Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Teknik Sipil"
+        },
+        {
+          "id": "ahli-muda-survei-terestris",
+          "name": "Ahli Muda Survei Terestris",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Teknik Sipil/Geografi"
+        },
+        {
+          "id": "ahli-muda-hidrografi-pesisir",
+          "name": "Ahli Muda Hidrografi Pesisir",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika"
+        },
+        {
+          "id": "ahli-muda-survei-pemetaan-udara",
+          "name": "Ahli Muda Survei Pemetaan Udara",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika"
+        },
+        {
+          "id": "manager-proyek-survei-dan-pemetaan-wilayah",
+          "name": "Manager Proyek Survei dan Pemetaan Wilayah",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Perencana Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Geografi/Geografi Lingkungan/Pembangunan Wilayah/Ilmu Lingkungan"
+        },
+        {
+          "id": "spesialis-sig",
+          "name": "Spesialis SIG",
+          "requiredPrograms": [
+            "perencanaan",
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Geomatika/Geografi/Perencanaan Wilayah dan Kota/Planologi/Urban Planning/Regional Planning/Kartografi dan Penginderaan Jauh/Teknik Sipil"
+        },
+        {
+          "id": "manajer-teknik-pembangunan-jalan-rel",
+          "name": "Manajer Teknik Pembangunan Jalan Rel",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "ahli-muda-teknik-dermaga",
+          "name": "Ahli Muda Teknik Dermaga",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "ahli-muda-pelaksanaan-pembongkaran-bangunan",
+          "name": "Ahli Muda Pelaksanaan Pembongkaran Bangunan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Pertambangan"
+        },
+        {
+          "id": "ahli-muda-grouting",
+          "name": "Ahli Muda Grouting",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Material/Teknik Mesin"
+        }
+      ],
+      "6": [
+        {
+          "id": "manajer-lapangan-pelaksanaan-pekerjaan-gedung",
+          "name": "Manajer Lapangan Pelaksanaan Pekerjaan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur/Pendidikan Teknik Sipil/Bangunan/Pendidikan Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "kepala-pengelola-lingkungan-bangunan-gedung",
+          "name": "Kepala Pengelola Lingkungan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Teknik Mesin/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pengawas-pekerjaan-struktur-bangunan-gedung-utama",
+          "name": "Pengawas Pekerjaan Struktur Bangunan Gedung Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur/Pendidikan Teknik Sipil/Bangunan/Pendidikan Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "perencana-struktur-bangunan-risha",
+          "name": "Perencana Struktur Bangunan RISHA",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "perakit-struktur-bangunan-risha",
+          "name": "Perakit Struktur Bangunan RISHA",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "manajer-produksi-campuran-aspal-panas",
+          "name": "Manajer Produksi Campuran Aspal Panas (Asphalt Mixing Plant Manager)",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin"
+        },
+        {
+          "id": "teknisi-laboratorium-beton-aspal-utama",
+          "name": "Teknisi Laboratorium Beton Aspal Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pengawas-konstruksi-fabrikasi-sipil-struktur",
+          "name": "Pengawas Konstruksi, Fabrikasi, Sipil dan Struktur",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Material/Teknik Material dan Metalurgi"
+        },
+        {
+          "id": "pelaksana-pemasangan-perlengkapan-jalan",
+          "name": "Pelaksana Pemasangan Perlengkapan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Arsitektur/Teknik Geodesi/Teknik Planologi/Teknik Perencanaan Wilayah dan Kota/Teknik Mesin/Teknik Material/Teknik Transportasi/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jalan",
+          "name": "Pelaksana Pemeliharaan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Arsitektur/Teknik Lingkungan/Teknik Geodesi/Teknik Planologi/Teknik Kelautan/Teknik Perencanaan Wilayah dan Kota/Teknik Geologi/Teknik Mesin/Teknik Material/Teknik Transportasi/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pelaksana-lapangan-perkerasan-jalan-beton",
+          "name": "Pelaksana Lapangan Perkerasan Jalan Beton",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Sarjana Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pemasangan-jembatan-rangka-baja-standar",
+          "name": "Pelaksana Lapangan Pekerjaan Pemasangan Jembatan Rangka Baja Standar",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "teknisi-jembatan-rangka-baja-utama",
+          "name": "Teknisi Jembatan Rangka Baja Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jembatan",
+          "name": "Pelaksana Pemeliharaan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil, Sarjana Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pengawas-lapangan-pekerjaan-jembatan-rangka-baja-panel-darurat-bailey",
+          "name": "Pengawas Lapangan Pekerjaan Jembatan Rangka Baja Panel Darurat (Bailey)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi"
+        },
+        {
+          "id": "pelaksana-terowongan-utama",
+          "name": "Pelaksana Terowongan Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "inspektur-bendungan-urukan",
+          "name": "Inspektur Bendungan Urukan",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-operasi-dan-pemeliharaan-bendungan-tipe-urukan-utama",
+          "name": "Pelaksana Operasi dan Pemeliharaan Bendungan Tipe Urukan Utama",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur-lanskap-iluminasi-interior",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Landscape/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-bendungan-utama",
+          "name": "Pelaksana Bendungan Utama",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur-lanskap-iluminasi-interior",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Lanskap/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "pengamat-irigasi",
+          "name": "Pengamat Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "pelaksana-pemasangan-pintu-air",
+          "name": "Pelaksana Pemasangan Pintu Air",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bangunan-pengaman-pantai",
+          "name": "Pelaksana Lapangan Pekerjaan Bangunan Pengaman Pantai",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "manajer-pelaksana-konstruksi-sistem-produksi-air-minum-spam",
+          "name": "Manajer Pelaksana Konstruksi Sistem Produksi Air Minum (SPAM)",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Teknik Kimia"
+        },
+        {
+          "id": "pengawas-lapangan-pekerjaan-drainase-perkotaan-muda",
+          "name": "Pengawas Lapangan Pekerjaan Drainase Perkotaan muda",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "teknisi-geoteknik",
+          "name": "Teknisi Geoteknik",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "surveyor-rekayasa",
+          "name": "Surveyor Rekayasa",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Sipil"
+        },
+        {
+          "id": "surveyor-terestris",
+          "name": "Surveyor Terestris",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Sipil"
+        },
+        {
+          "id": "pengawas-pekerjaan-pengelasan-rel-kereta-api",
+          "name": "Pengawas Pekerjaan Pengelasan Rel Kereta Api",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "perawat-fasilitas-pelabuhan",
+          "name": "Perawat Fasilitas Pelabuhan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        }
+      ],
+      "5": [
+        {
+          "id": "pelaksana-lapangan-pekerjaan-gedung-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Gedung Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "pengawas-pekerjaan-struktur-bangunan-gedung-madya",
+          "name": "Pengawas Pekerjaan Struktur Bangunan Gedung Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Arsitektur/Teknik Arsitektur"
+        },
+        {
+          "id": "pembuat-panel-struktur-risha",
+          "name": "Pembuat Panel Struktur RISHA",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-madya-perawatan-bangunan-gedung",
+          "name": "Pelaksana Madya Perawatan Bangunan Gedung",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi Bidang Konstruksi"
+        },
+        {
+          "id": "teknisi-laboratorium-beton-aspal-madya",
+          "name": "Teknisi Laboratorium Beton Aspal Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-pemasangan-perlengkapan-jalan-madya",
+          "name": "Pelaksana Pemasangan Perlengkapan Jalan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Arsitektur/Teknik Geodesi/Teknik Planologi/Teknik Perencanaan Wilayah dan Kota/Teknik Mesin/Teknik Material/Teknik Transportasi"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-jalan-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Jalan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jalan-madya",
+          "name": "Pelaksana Pemeliharaan Jalan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Arsitektur/Teknik Lingkungan/Teknik Geodesi/Teknik Planologi/Teknik Kelautan/Teknik Perencanaan Wilayah dan Kota/Teknik Geologi/Teknik Mesin/Teknik Material/Teknik Transportasi"
+        },
+        {
+          "id": "pelaksana-lapangan-perkerasan-jalan-beton-madya",
+          "name": "Pelaksana Lapangan Perkerasan Jalan Beton Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pemasangan-jembatan-rangka-baja-standar-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Pemasangan Jembatan Rangka Baja Standar Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "teknisi-jembatan-rangka-baja-madya",
+          "name": "Teknisi Jembatan Rangka Baja Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jembatan-madya",
+          "name": "Pelaksana Pemeliharaan Jembatan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-jembatan-rangka-baja-panel-darurat-bailey",
+          "name": "Pelaksana Lapangan Pekerjaan Jembatan Rangka Baja Panel Darurat (Bailey)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": "Seluruh Jurusan/Program Studi"
+        },
+        {
+          "id": "pelaksana-terowongan-madya",
+          "name": "Pelaksana Terowongan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "inspektur-bendungan-urukan-madya",
+          "name": "Inspektur Bendungan Urukan Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-operasi-dan-pemeliharaan-bendungan-tipe-urukan",
+          "name": "Pelaksana Operasi dan Pemeliharaan Bendungan Tipe Urukan",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur-lanskap-iluminasi-interior",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Landscape/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-bendungan-madya",
+          "name": "Pelaksana Bendungan Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "arsitektur-lanskap-iluminasi-interior",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan/Teknik Geologi/Geoteknik/Teknik Mesin/Teknik Elektro/Arsitektur Lanskap/Teknik Geodesi/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-saluran-irigasi-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Saluran Irigasi Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "pelaksana-pemasangan-pintu-air-madya",
+          "name": "Pelaksana Pemasangan Pintu Air Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bangunan-pengaman-pantai-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Bangunan Pengaman Pantai Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bangunan-air-limbah-permukiman-setempat-dan-terpusat-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Bangunan Air Limbah Permukiman (Setempat dan Terpusat) Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Teknik Kimia"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pemasangan-pipa-leachate-lindi-dan-pipa-gas-ventilasi-di-tpa-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Pemasangan Pipa Leachate (Lindi) dan Pipa Gas/Ventilasi di TPA Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Teknik Kimia/Teknik Mesin"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-lapisan-kedap-air-di-tempat-pemrosesan-akhir-tpa-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Lapisan Kedap Air di Tempat Pemrosesan Akhir (TPA) Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan"
+        },
+        {
+          "id": "pelaksana-pembuatan-fasilitas-sampah-dan-limbah-madya",
+          "name": "Pelaksana Pembuatan Fasilitas Sampah dan Limbah Madya",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Penyehatan/Teknik Kimia"
+        },
+        {
+          "id": "pengawas-lapangan-pekerjaan-drainase-perkotaan-madya",
+          "name": "Pengawas Lapangan Pekerjaan Drainase Perkotaan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "teknisi-geoteknik-madya",
+          "name": "Teknisi Geoteknik Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Geologi/Geoteknik"
+        },
+        {
+          "id": "teknisi-survei-terestris",
+          "name": "Teknisi Survei Terestris",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Geodesi/Teknik Sipil"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pembangunan-jalan-rel-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Pembangunan Jalan Rel Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "pengawas-pekerjaan-pengelasan-rel-kereta-api-madya",
+          "name": "Pengawas Pekerjaan Pengelasan Rel Kereta Api Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Transportasi"
+        },
+        {
+          "id": "perawat-fasilitas-pelabuhan-madya",
+          "name": "Perawat Fasilitas Pelabuhan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Kelautan"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-grouting",
+          "name": "Pelaksana Lapangan Pekerjaan Grouting",
+          "requiredPrograms": [
+            "konstruksi",
+            "lingkungan",
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Lingkungan/Teknik Material/Teknik Mesin"
+        }
+      ],
+      "4": [
+        {
+          "id": "pelaksana-lapangan-pekerjaan-gedung",
+          "name": "Pelaksana Lapangan Pekerjaan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-gambar-bangunan-gedung",
+          "name": "Juru Gambar Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-struktur-bangunan-gedung",
+          "name": "Pengawas Pekerjaan Struktur Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-laboratorium-beton-aspal",
+          "name": "Teknisi Laboratorium Beton Aspal",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-produksi-campuran-aspal-panas-muda",
+          "name": "Pelaksana Produksi Campuran Aspal Panas Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-gambar-pekerjaan-jalan-dan-jembatan",
+          "name": "Juru Gambar Pekerjaan Jalan dan Jembatan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pemasangan-perlengkapan-jalan-muda",
+          "name": "Pelaksana Pemasangan Perlengkapan Jalan Muda",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Arsitektur/Teknik Geodesi/Teknik Planologi/Teknik Perencanaan Wilayah dan Kota/Teknik Mesin/Teknik Material/Teknik Transportasi"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-jalan",
+          "name": "Pelaksana Lapangan Pekerjaan Jalan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jalan-muda",
+          "name": "Pelaksana Pemeliharaan Jalan Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-perkerasan-jalan-beton-muda",
+          "name": "Pelaksana Lapangan Perkerasan Jalan Beton Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-jembatan-rangka-baja",
+          "name": "Teknisi Jembatan Rangka Baja",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": "Semua Program Studi"
+        },
+        {
+          "id": "pelaksana-pemeliharaan-jembatan-muda",
+          "name": "Pelaksana Pemeliharaan Jembatan Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": "Semua Program Studi"
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-saluran-irigasi",
+          "name": "Pelaksana Lapangan Pekerjaan Saluran Irigasi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-operasi-dan-pemeliharaan-jaringan-irigasi",
+          "name": "Pelaksana Pekerjaan Operasi dan Pemeliharaan Jaringan Irigasi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "juru-pengairan",
+          "name": "Juru Pengairan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-pemeliharaan-jaringan-irigasi",
+          "name": "Pelaksana Pekerjaan Pemeliharaan Jaringan Irigasi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bronjong",
+          "name": "Pelaksana Lapangan Pekerjaan Bronjong",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-pengerukan",
+          "name": "Teknisi Pengerukan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-pemeliharaan-sungai-muda",
+          "name": "Pelaksana Pekerjaan Pemeliharaan Sungai Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-konstruksi-bangunan-unit-distribusi-spam",
+          "name": "Pelaksana Konstruksi Bangunan Unit Distribusi SPAM",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bangunan-air-limbah-permukiman-setempat-dan-terpusat",
+          "name": "Pelaksana Lapangan Pekerjaan Bangunan Air Limbah Permukiman (setempat dan terpusat)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pemasangan-pipa-leachate-lindi-dan-pipa-gas-ventilasi-di-tpa",
+          "name": "Pelaksana Lapangan Pekerjaan Pemasangan Pipa Leachate (Lindi) dan Pipa Gas/Ventilasi Di TPA",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-lapisan-kedap-air-di-tempat-pemrosesan-akhir-tpa",
+          "name": "Pelaksana Lapangan Pekerjaan Lapisan Kedap Air di Tempat Pemrosesan Akhir (TPA)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pembuatan-fasilitas-sampah-dan-limbah-muda",
+          "name": "Pelaksana Pembuatan Fasilitas Sampah dan Limbah Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-drainase-perkotaan",
+          "name": "Pelaksana Lapangan Pekerjaan Drainase Perkotaan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Pengairan"
+        },
+        {
+          "id": "operator-utama-survei-terestris",
+          "name": "Operator Utama Survei Terestris",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-pembangunan-jalan-rel",
+          "name": "Pelaksana Lapangan Pekerjaan Pembangunan Jalan Rel",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-pengelasan-rel-kereta-api-muda",
+          "name": "Pengawas Pekerjaan Pengelasan Rel Kereta Api Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "perawat-fasilitas-pelabuhan-muda",
+          "name": "Perawat Fasilitas Pelabuhan Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "juru-gambar-bangunan-gedung-level-3",
+          "name": "Juru Gambar Bangunan Gedung Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-gedung-level-3",
+          "name": "Pelaksana Lapangan Pekerjaan Gedung Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-pemasangan-installer-rangka-atap-baja-ringan",
+          "name": "Mandor Pemasangan (Installer) Rangka Atap Baja Ringan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-pemasangan-rangka-dinding-lantai-baja-ringan",
+          "name": "Mandor Pemasangan Rangka Dinding dan Lantai Baja Ringan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-konstruksi-level-3",
+          "name": "Mandor Konstruksi Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-tukang-pasang-beton-precast",
+          "name": "Mandor Tukang Pasang Beton Precast",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pemasang-perancah-acuan-cetakan-beton",
+          "name": "Pemasang Perancah Dan Acuan/Cetakan Beton",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-produksi-campuran-aspal-panas",
+          "name": "Pelaksana Produksi Campuran Aspal Panas",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-jalan-level-3",
+          "name": "Pelaksana Lapangan Pekerjaan Jalan Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-gambar-pekerjaan-jalan-dan-jembatan-level-3",
+          "name": "Juru Gambar Pekerjaan Jalan dan Jembatan Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-perkerasan-jalan",
+          "name": "Mandor Perkerasan Jalan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-pekerjaan-timbunan-tubuh-bendungan-tipe-urugan",
+          "name": "Mandor Pekerjaan Timbunan Tubuh Bendungan Tipe Urugan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-pemeliharaan-jaringan-irigasi-level-3",
+          "name": "Pelaksana Pekerjaan Pemeliharaan Jaringan Irigasi Level_3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-saluran-irigasi-level-3",
+          "name": "Pelaksana Lapangan Pekerjaan Saluran Irigasi Level_3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-pemeliharaan-sungai",
+          "name": "Pelaksana Pekerjaan Pemeliharaan Sungai",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-bronjong-level-3",
+          "name": "Pelaksana Lapangan Pekerjaan Bronjong Level_3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-konstruksi-bangunan-unit-distribusi-spam-level-3",
+          "name": "Pelaksana Konstruksi Bangunan Unit Distribusi SPAM Level_3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-madya-survei-terestris",
+          "name": "Operator Madya Survei Terestris",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-ukur-surveyor",
+          "name": "Juru Ukur (Surveyor)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-grouting",
+          "name": "Operator Grouting",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "juru-gambar-bangunan-gedung-level-2",
+          "name": "Juru Gambar Bangunan Gedung Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-gedung-level-2",
+          "name": "Pelaksana Lapangan Pekerjaan Gedung Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-cat-bangunan-gedung-level-2",
+          "name": "Tukang Cat Bangunan Gedung Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-plester-bangunan-gedung-level-2",
+          "name": "Tukang Plester Bangunan Gedung Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-ubin-level-2",
+          "name": "Tukang Pasang Ubin Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-bata-level-2",
+          "name": "Tukang Pasang Bata Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-kayu-konstruksi",
+          "name": "Tukang Kayu Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-besi-beton-level-2",
+          "name": "Tukang Besi Beton Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-bangunan-gedung",
+          "name": "Tukang Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-pemasangan-installer-rangka-atap-baja-ringan-level-2",
+          "name": "Mandor Pemasangan (Installer) Rangka Atap Baja Ringan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-pemasangan-rangka-dinding-lantai-baja-ringan-level-2",
+          "name": "Mandor Pemasangan Rangka Dinding dan Lantai Baja Ringan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-tukang-cat-bangunan",
+          "name": "Pengawas Tukang Cat Bangunan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-konstruksi-level-2",
+          "name": "Mandor Konstruksi Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-tukang-pasang-beton-precast-level-2",
+          "name": "Mandor Tukang Pasang Beton Precast Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-water-proofing",
+          "name": "Tukang Pasang Water Proofing",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-jalan-level-2",
+          "name": "Pelaksana Lapangan Pekerjaan Jalan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-gambar-pekerjaan-jalan-dan-jembatan-level-2",
+          "name": "Juru Gambar Pekerjaan Jalan dan Jembatan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mandor-perkerasan-jalan-level-2",
+          "name": "Mandor Perkerasan Jalan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-perakit-jembatan-rangka-baja-panel-darurat-bailey",
+          "name": "Tukang Pasang/Perakit Jembatan Rangka Baja Panel Darurat (Bailey)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-saluran-irigasi-level-2",
+          "name": "Pelaksana Lapangan Pekerjaan Saluran Irigasi Level_2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-muda-survei-terestris",
+          "name": "Operator Muda Survei Terestris",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-ukur-surveyor-level-2",
+          "name": "Juru Ukur (Surveyor) Level_2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "1": [
+        {
+          "id": "tukang-cat-bangunan-gedung",
+          "name": "Tukang Cat Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-plester-bangunan-gedung",
+          "name": "Tukang Plester Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-plester-bangunan-gedung-level-2",
+          "name": "Tukang Plester Bangunan Gedung Level_2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-ubin",
+          "name": "Tukang Pasang Ubin",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-bata",
+          "name": "Tukang Pasang Bata",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-kayu",
+          "name": "Tukang Kayu",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-kayu-konstruksi-level-1",
+          "name": "Tukang Kayu Konstruksi Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-besi-beton",
+          "name": "Tukang Besi Beton",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-bangunan-gedung-level-1",
+          "name": "Tukang Bangunan Gedung Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-rangka-atap-baja-ringan",
+          "name": "Tukang Pasang Rangka Atap Baja Ringan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-aplikator-instalatur-baja-ringan",
+          "name": "Tukang Pasang/Aplikator/Instalatur Baja Ringan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-water-proofing-level-1",
+          "name": "Tukang Pasang Water Proofing Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "mekanikal": {
+      "9": [
+        {
+          "id": "ahli-madya-mekanikal",
+          "name": "Ahli Madya Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-perencanaan-sistem-tata-udara",
+          "name": "Ahli Perencanaan Sistem Tata Udara",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Teknik Fisika"
+        },
+        {
+          "id": "ahli-pelaksana-teknik-plambing",
+          "name": "Ahli Pelaksana Teknik Plambing",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Lingkungan/Penyehatan/Sipil"
+        },
+        {
+          "id": "pengkaji-teknis-proteksi-kebakaran",
+          "name": "Pengkaji Teknis Proteksi Kebakaran",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-utama-pesawat-lift-dan-eskalator",
+          "name": "Ahli Utama Pesawat Lift dan Eskalator",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Elektro/Fisika"
+        },
+        {
+          "id": "ahli-pemeriksa-kelaikan-fungsi-mekanikal-bangunan-gedung-bertingkat",
+          "name": "Ahli Pemeriksa Kelaikan Fungsi Mekanikal Bangunan Gedung Bertingkat",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-pemeriksa-kelaikan-fungsi-elektrikal-bangunan-gedung",
+          "name": "Ahli Pemeriksa Kelaikan Fungsi Elektrikal Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Elektro"
+        },
+        {
+          "id": "ahli-utama-bidang-keahlian-teknik-mekanikal",
+          "name": "Ahli Utama Bidang Keahlian Teknik Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-elektrikal-konstruksi-bangunan-gedung",
+          "name": "Ahli Elektrikal Konstruksi Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Elektro/Fisika/Mesin"
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-mekanikal-original",
+          "name": "Ahli Madya Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-perencanaan-sistem-tata-udara",
+          "name": "Ahli Madya Perencanaan Sistem Tata Udara",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Teknik Fisika"
+        },
+        {
+          "id": "ahli-madya-pelaksana-teknik-plambing",
+          "name": "Ahli Madya Pelaksana Teknik Plambing",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Lingkungan/Penyehatan/Sipil"
+        },
+        {
+          "id": "pengkaji-madya-teknis-proteksi-kebakaran",
+          "name": "Pengkaji Madya Teknis Proteksi Kebakaran",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-madya-pesawat-lift-dan-eskalator",
+          "name": "Ahli Madya Pesawat Lift dan Eskalator",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Elektro/Fisika"
+        },
+        {
+          "id": "ahli-madya-pemeriksa-kelaikan-fungsi-mekanikal-bangunan-gedung-bertingkat",
+          "name": "Ahli Madya Pemeriksa Kelaikan Fungsi Mekanikal Bangunan Gedung Bertingkat",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-madya-pemeriksa-kelaikan-fungsi-elektrikal-bangunan-gedung",
+          "name": "Ahli Madya Pemeriksa Kelaikan Fungsi Elektrikal Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Elektro/Mesin"
+        },
+        {
+          "id": "ahli-madya-bidang-keahlian-teknik-mekanikal",
+          "name": "Ahli Madya Bidang Keahlian Teknik Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-madya-elektrikal-konstruksi-bangunan-gedung",
+          "name": "Ahli Madya Elektrikal Konstruksi Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Elektro/Fisika/Mesin"
+        },
+        {
+          "id": "manajer-alat-berat",
+          "name": "Manajer Alat Berat",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "ahli-madya-launching-girder",
+          "name": "Ahli Madya Launching Girder",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-mekanikal",
+          "name": "Ahli Muda Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-perencanaan-sistem-tata-udara",
+          "name": "Ahli Muda Perencanaan Sistem Tata Udara",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Fisika/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "ahli-muda-pelaksana-teknik-plambing",
+          "name": "Ahli Muda Pelaksana Teknik Plambing",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Lingkungan/Penyehatan/Sipil/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "pengkaji-muda-teknis-proteksi-kebakaran",
+          "name": "Pengkaji Muda Teknis Proteksi Kebakaran",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "ahli-muda-pesawat-lift-dan-eskalator",
+          "name": "Ahli Muda Pesawat Lift dan Eskalator",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Elektro/Fisika/Pendidikan Teknik Mesin/Elektro"
+        },
+        {
+          "id": "ahli-muda-bidang-keahlian-teknik-mekanikal",
+          "name": "Ahli Muda Bidang Keahlian Teknik Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "ahli-muda-elektrikal-konstruksi-bangunan-gedung",
+          "name": "Ahli Muda Elektrikal Konstruksi Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Elektro/Fisika/Mesin/Pendidikan Teknik Elektro"
+        },
+        {
+          "id": "ahli-muda-launching-girder",
+          "name": "Ahli Muda Launching Girder",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        }
+      ],
+      "6": [
+        {
+          "id": "manajer-pelaksana-lapangan-pekerjaan-mekanikal",
+          "name": "Manajer Pelaksana Lapangan Pekerjaan Mekanikal",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "pengawas-pekerjaan-mekanikal-bangunan-gedung",
+          "name": "Pengawas Pekerjaan Mekanikal Bangunan Gedung",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Pendidikan Teknik Mesin"
+        },
+        {
+          "id": "pelaksana-erection-girder",
+          "name": "Pelaksana Erection Girder",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        },
+        {
+          "id": "pelaksana-launching-gantry",
+          "name": "Pelaksana Launching Gantry",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        }
+      ],
+      "5": [
+        {
+          "id": "pelaksana-teknik-plambing-madya",
+          "name": "Pelaksana Teknik Plambing Madya",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Lingkungan/Penyehatan/Kimia/Sipil"
+        },
+        {
+          "id": "pengawas-pekerjaan-mekanikal-bangunan-gedung-madya",
+          "name": "Pengawas Pekerjaan Mekanikal Bangunan Gedung Madya",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin"
+        },
+        {
+          "id": "pengawas-erection-girder",
+          "name": "Pengawas Erection Girder",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        },
+        {
+          "id": "pengawas-launching-gantry",
+          "name": "Pengawas Launching Gantry",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Teknik Mesin/Teknik Elektro"
+        }
+      ],
+      "4": [
+        {
+          "id": "pelaksana-teknik-plambing-muda",
+          "name": "Pelaksana Teknik Plambing Muda",
+          "requiredPrograms": [
+            "mekanikal"
+          ],
+          "additionalRequirement": "Khusus Teknik Mesin/Lingkungan/Penyehatan/Kimia/Sipil"
+        },
+        {
+          "id": "teknisi-fire-alarm",
+          "name": "Teknisi Fire Alarm",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-mekanikal-bangunan-gedung-muda",
+          "name": "Pengawas Pekerjaan Mekanikal Bangunan Gedung Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "penyambung-pipa-polietilena-dengan-fusi-panas",
+          "name": "Penyambung Pipa Polietilena Dengan Fusi Panas",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-prestressing-equipment",
+          "name": "Teknisi Prestressing Equipment",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-scaffolding",
+          "name": "Teknisi Scaffolding",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-scaffolding",
+          "name": "Pengawas Scaffolding",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "tukang-plambing-level-3",
+          "name": "Tukang Plambing Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-heating-ventilation-dan-air-condition-hvac",
+          "name": "Mekanik Heating, Ventilation, dan Air Condition (HVAC)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-engine-tingkat-dasar",
+          "name": "Mekanik Engine Tingkat Dasar",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-kapal-keruk",
+          "name": "Mekanik Kapal Keruk",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-hidrolik-alat-berat-senior",
+          "name": "Mekanik Hidrolik Alat Berat Senior",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-asphalt-mixing-plant",
+          "name": "Mekanik Asphalt Mixing Plant (Asphalt Mixing Plant Mechanic)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mesin-pencampur-aspal",
+          "name": "Operator Mesin Pencampur Aspal",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mesin-penggelar-aspal",
+          "name": "Operator Mesin Penggelar Aspal",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-backhoe-loader-level-3",
+          "name": "Operator Backhoe Loader Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-wheel-excavator-senior",
+          "name": "Operator Wheel Excavator Senior",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pompa-beton",
+          "name": "Operator Pompa Beton",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-bore-pile-level-3",
+          "name": "Operator Bore Pile Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-hydrolic-hammer-breaker-level-3",
+          "name": "Operator Hydrolic Hammer Breaker Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pile-drive-hammer-level-3",
+          "name": "Operator Pile Drive Hammer Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-ripper-tractor-level-3",
+          "name": "Operator Ripper Tractor Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-vibrator-roller-level-3",
+          "name": "Operator Vibrator Roller Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pneumatic-tire-roller-level-3",
+          "name": "Operator Pneumatic Tire Roller Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-tandem-roller-level-3",
+          "name": "Operator Tandem Roller Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-crane-mobil-level-3",
+          "name": "Operator Crane Mobil Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-rough-terrain-crane",
+          "name": "Operator Rough Terrain Crane",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-truck-mounted-crane",
+          "name": "Operator Truck Mounted Crane",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mobile-crane-kapasitas-di-atas-50-ton",
+          "name": "Operator Mobile Crane Kapasitas di atas 50 Ton",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-tower-crane-level-3",
+          "name": "Operator Tower Crane Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-bulldozer-level-3",
+          "name": "Operator Bulldozer Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-motor-grader-level-3",
+          "name": "Operator Motor Grader Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-wheel-loader-level-3",
+          "name": "Operator Wheel Loader Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mesin-penghampar-beton-semen-concrete-paver-operator-level-3",
+          "name": "Operator Mesin Penghampar Beton Semen (Concrete Paver Operator) Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-cold-milling-machine-level-3",
+          "name": "Operator Cold Milling Machine Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-batching-plant-level-3",
+          "name": "Operator Batching Plant Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-launching-gantry",
+          "name": "Operator Launching Gantry",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-gondola-pada-bangunan-gedung-level-3",
+          "name": "Operator Gondola pada Bangunan Gedung Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "tukang-plambing",
+          "name": "Tukang Plambing",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-pipa-pipe-fitter",
+          "name": "Tukang Pasang Pipa (Pipe Fitter)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-pasang-pipa",
+          "name": "Tukang Pasang Pipa",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-konstruksi-plat-dan-pipa-level-2",
+          "name": "Tukang Las Konstruksi Plat dan Pipa Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-listrik-level-2",
+          "name": "Tukang Las Listrik Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-tig-posisi-bawah-tangan-level-2",
+          "name": "Tukang Las TIG Posisi Bawah Tangan Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-welder-gas-dan-electric-welder-level-2",
+          "name": "Tukang Las/Welder/Gas dan Electric Welder Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-las-oxyacetylene",
+          "name": "Juru Las Oxyacetylene",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-hidrolik-alat-berat-yunior",
+          "name": "Mekanik Hidrolik Alat Berat Yunior",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-dump-truck",
+          "name": "Operator Dump Truck",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-backhoe-loader",
+          "name": "Operator Backhoe Loader",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-wheel-excavator-yunior",
+          "name": "Operator Wheel Excavator Yunior",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-scaffolding",
+          "name": "Operator Scaffolding",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pompa-beton-level-2",
+          "name": "Operator Pompa Beton Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-bore-pile",
+          "name": "Operator Bore Pile",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-hydrolic-hammer-breaker",
+          "name": "Operator Hydrolic Hammer Breaker",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pile-drive-hammer",
+          "name": "Operator Pile Drive Hammer",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-ripper-tractor",
+          "name": "Operator Ripper Tractor",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-vibrator-roller",
+          "name": "Operator Vibrator Roller",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-pneumatic-tire-roller",
+          "name": "Operator Pneumatic Tire Roller",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-tandem-roller",
+          "name": "Operator Tandem Roller",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-crane-mobil",
+          "name": "Operator Crane Mobil",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-engine-tingkat-dasar-level-2",
+          "name": "Mekanik Engine Tingkat Dasar Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-truck-mounted-crane-level-2",
+          "name": "Operator Truck Mounted Crane Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mobile-crane-kapasitas-di-atas-50-ton-level-2",
+          "name": "Operator Mobile Crane Kapasitas di atas 50 Ton Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-crane-jembatan",
+          "name": "Operator Crane Jembatan",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-tower-crane-level-2",
+          "name": "Operator Tower Crane Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-bulldozer-level-2",
+          "name": "Operator Bulldozer Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-motor-grader-level-2",
+          "name": "Operator Motor Grader Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-wheel-loader-level-2",
+          "name": "Operator Wheel Loader Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mesin-pemecah-batu",
+          "name": "Operator Mesin Pemecah Batu",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-mesin-penghampar-beton-semen-concrete-paver-operator-level-2",
+          "name": "Operator Mesin Penghampar Beton Semen (Concrete Paver Operator) Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-cold-milling-machine-level-2",
+          "name": "Operator Cold Milling Machine Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "mekanik-tower-crane",
+          "name": "Mekanik Tower Crane",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-batching-plant-level-2",
+          "name": "Operator Batching Plant Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-gondola-pada-bangunan-gedung",
+          "name": "Operator Gondola Pada Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-forklift",
+          "name": "Operator Forklift",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-slinging-and-rigging",
+          "name": "Operator Slinging and Rigging",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "1": [
+        {
+          "id": "tukang-las-konstruksi-plat-dan-pipa-level-1",
+          "name": "Tukang Las Konstruksi Plat dan Pipa Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-listrik-level-1",
+          "name": "Tukang Las Listrik Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-tig-posisi-bawah-tangan-level-1",
+          "name": "Tukang Las TIG Posisi Bawah Tangan Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "tukang-las-welder-gas-dan-electric-welder-level-1",
+          "name": "Tukang Las/Welder/Gas dan Electric Welder Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-scaffolding-level-1",
+          "name": "Operator Scaffolding Level 1",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "elektrikal": {
+      "8": [
+        {
+          "id": "ahli-madya-elektrikal",
+          "name": "Ahli Madya Elektrikal",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-elektrikal",
+          "name": "Ahli Muda Elektrikal",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "tata-lingkungan": {
+      "9": [
+        {
+          "id": "ahli-penanggulangan-kehilangan-air",
+          "name": "Ahli Penanggulangan Kehilangan Air",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-deteksi-kebocoran-commissioning-jaringan-perpipaan-spam",
+          "name": "Ahli Deteksi Kebocoran dan Commissioning Jaringan Perpipaan SPAM",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-teknik-lingkungan-bidang-jasa-konstruksi",
+          "name": "Ahli Teknik Lingkungan Bidang Jasa Konstruksi",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-perencana-sistem-sanitasi-lingkungan-air-limbah-pemukiman",
+          "name": "Ahli Perencana Sistem Sanitasi Lingkungan (Air Limbah Pemukiman)",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-bidang-teknik-perpipaan",
+          "name": "Ahli Utama Bidang Teknik Perpipaan",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-perencana-pengelolaan-sampah",
+          "name": "Ahli Utama Perencana Pengelolaan Sampah",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-penanggulangan-kehilangan-air",
+          "name": "Ahli Madya Penanggulangan Kehilangan Air",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-teknik-lingkungan-bidang-jasa-konstruksi",
+          "name": "Ahli Madya Teknik Lingkungan Bidang Jasa Konstruksi",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-perencana-sistem-sanitasi-lingkungan-air-limbah-pemukiman",
+          "name": "Ahli Madya Perencana Sistem Sanitasi Lingkungan (Air Limbah Pemukiman)",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-bidang-teknik-perpipaan",
+          "name": "Ahli Madya Bidang Teknik Perpipaan",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-perencana-pengelolaan-sampah",
+          "name": "Ahli Madya Perencana Pengelolaan Sampah",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-teknik-lingkungan-bidang-jasa-konstruksi",
+          "name": "Ahli Muda Teknik Lingkungan Bidang Jasa Konstruksi",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-perencana-sistem-sanitasi-lingkungan-air-limbah-pemukiman",
+          "name": "Ahli Muda Perencana Sistem Sanitasi Lingkungan (Air Limbah Pemukiman)",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-bidang-teknik-perpipaan",
+          "name": "Ahli Muda Bidang Teknik Perpipaan",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-perencana-pengelolaan-sampah",
+          "name": "Ahli Muda Perencana Pengelolaan Sampah",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "6": [
+        {
+          "id": "commissioning-ipa-utama",
+          "name": "Commissioning IPA Utama",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "fasilitator-teknis-dalam-pembangunan-sarana-sanitasi-berbasis-masyarakat",
+          "name": "Fasilitator Teknis Dalam Pembangunan Sarana Sanitasi Berbasis Masyarakat",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-senior-pekerjaan-perpipaan-air-limbah-rumah-tangga",
+          "name": "Pengawas Senior Pekerjaan Perpipaan Air Limbah Rumah Tangga",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-teknik-perpipaan-utama",
+          "name": "Pengawas Pekerjaan Teknik Perpipaan Utama",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pengelolaan-tempat-pemrosesan-akhir-tpa-sampah",
+          "name": "Pengawas Pengelolaan Tempat Pemrosesan Akhir (TPA) Sampah",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "5": [
+        {
+          "id": "teknisi-operasi-pemeliharaan-unit-pelayanan-air-minum-madya",
+          "name": "Teknisi Operasi dan Pemeliharaan Unit Pelayanan Air Minum Madya",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "commissioning-ipa",
+          "name": "Commissioning IPA",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pemeriksa-kualitas-air-spam",
+          "name": "Pelaksana Pemeriksa Kualitas Air SPAM",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "kepala-laboratorium-air-minum",
+          "name": "Kepala Laboratorium Air Minum",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "fasilitator-teknis-dalam-pembangunan-sarana-sanitasi-berbasis-masyarakat-madya",
+          "name": "Fasilitator Teknis Dalam Pembangunan Sarana Sanitasi Berbasis Masyarakat Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-yunior-pekerjaan-perpipaan-air-limbah-rumah-tangga",
+          "name": "Pengawas Yunior Pekerjaan Perpipaan Air Limbah Rumah Tangga",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-perpipaan-madya",
+          "name": "Pelaksana Lapangan Pekerjaan Perpipaan Madya",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-teknik-perpipaan-madya",
+          "name": "Pengawas Pekerjaan Teknik Perpipaan Madya",
+          "requiredPrograms": [
+            "lingkungan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pengelolaan-tempat-pemrosesan-akhir-tpa-sampah-madya",
+          "name": "Pengawas Pengelolaan Tempat Pemrosesan Akhir (TPA) Sampah Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "4": [
+        {
+          "id": "teknisi-operasi-pemeliharaan-unit-pelayanan-air-minum",
+          "name": "Teknisi Operasi dan Pemeliharaan Unit Pelayanan Air Minum",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "analis-laboratorium-air-minum",
+          "name": "Analis Laboratorium Air Minum",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "supervisor-mekanikal-elektrikal-air-minum",
+          "name": "Supervisor Mekanikal Elektrikal Air Minum",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "teknisi-yunior-pemasangan-pipa-transmisi-distribusi-alat-ukur",
+          "name": "Teknisi Yunior Pemasangan Pipa Transmisi dan Distribusi Alat Ukur (Alat Ukur Tekanan dan Debit) dan Peralatan (Fitting dan Valve)",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-lapangan-pekerjaan-perpipaan-muda",
+          "name": "Pelaksana Lapangan Pekerjaan Perpipaan Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-teknik-perpipaan-muda",
+          "name": "Pengawas Pekerjaan Teknik Perpipaan Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pengelolaan-tempat-pemrosesan-akhir-tpa-sampah-muda",
+          "name": "Pengawas Pengelolaan Tempat Pemrosesan Akhir (TPA) Sampah Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pengelolaan-tpa-sampah",
+          "name": "Pelaksana Pengelolaan TPA Sampah",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pengolahan-sampah",
+          "name": "Pelaksana Pengolahan Sampah",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "instalatur-unit-pelayanan-air-minum-level-3",
+          "name": "Instalatur Unit Pelayanan Air Minum Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-instalasi-pengolahan-lumpur-tinja",
+          "name": "Operator Instalasi Pengolahan Lumpur Tinja",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pengolahan-sampah-level-3",
+          "name": "Pelaksana Pengolahan Sampah Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pengelolaan-tpa-sampah-level-3",
+          "name": "Pelaksana Pengelolaan TPA Sampah Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "instalatur-unit-pelayanan-air-minum",
+          "name": "Instalatur Unit Pelayanan Air Minum",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-instalasi-pengolahan-air-minum",
+          "name": "Operator Instalasi Pengolahan Air Minum",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "operator-instalasi-pengolahan-lumpur-tinja-level-2",
+          "name": "Operator Instalasi Pengolahan Lumpur Tinja Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "perencanaan-wilayah-kota": {
+      "9": [
+        {
+          "id": "ahli-utama-perencana-tata-ruang",
+          "name": "Ahli Utama Perencana Tata Ruang Wilayah dan Kota",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-penyusunan-peraturan-zonasi",
+          "name": "Ahli Penyusunan Peraturan Zonasi",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-perencana-tata-bangunan-lingkungan",
+          "name": "Ahli Perencana Tata Bangunan dan Lingkungan",
+          "requiredPrograms": [
+            "perencanaan",
+            "arsitektur"
+          ],
+          "additionalRequirement": "PPAR + STRA (untuk Arsitektur)"
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-perencana-tata-ruang",
+          "name": "Ahli Madya Perencana Tata Ruang Wilayah dan Kota",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-penyusunan-peraturan-zonasi",
+          "name": "Ahli Madya Penyusunan Peraturan Zonasi",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-perencana-tata-bangunan-lingkungan",
+          "name": "Ahli Madya Perencana Tata Bangunan dan Lingkungan",
+          "requiredPrograms": [
+            "perencanaan",
+            "arsitektur"
+          ],
+          "additionalRequirement": "PPAR + STRA (untuk Arsitektur)"
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-perencana-tata-ruang",
+          "name": "Ahli Muda Perencana Tata Ruang Wilayah dan Kota",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-perencana-wilayah-pesisir",
+          "name": "Ahli Muda Perencana Wilayah Pesisir dan Pulau-Pulau Kecil",
+          "requiredPrograms": [
+            "perencanaan"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "penyusun-rencana-pengembangan-infrastruktur",
+          "name": "Penyusun Rencana Pengembangan Infrastruktur Wilayah",
+          "requiredPrograms": [
+            "perencanaan",
+            "arsitektur",
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "arsitektur-lanskap-iluminasi-interior": {
+      "9": [
+        {
+          "id": "ahli-perencana-ruang-terbuka-hijau",
+          "name": "Ahli Perencana Ruang Terbuka Hijau",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior",
+            "arsitektur"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "perancang-lanskap",
+          "name": "Perancang Lanskap",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-perencanaan-iluminasi",
+          "name": "Ahli Perencanaan Iluminasi",
+          "requiredPrograms": [
+            "arsitektur",
+            "konstruksi",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "arsitek-utama-interior",
+          "name": "Arsitek Utama Interior",
+          "requiredPrograms": [
+            "arsitektur",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-perencana-ruang-terbuka-hijau",
+          "name": "Ahli Madya Perencana Ruang Terbuka Hijau",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior",
+            "arsitektur"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "perancang-lanskap-madya",
+          "name": "Perancang Lanskap Madya",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior",
+            "arsitektur"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-perencanaan-iluminasi",
+          "name": "Ahli Madya Perencanaan Iluminasi",
+          "requiredPrograms": [
+            "arsitektur",
+            "konstruksi",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "arsitek-madya-interior",
+          "name": "Arsitek Madya Interior",
+          "requiredPrograms": [
+            "arsitektur",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "7": [
+        {
+          "id": "perancang-lanskap-muda",
+          "name": "Perancang Lanskap Muda",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior",
+            "arsitektur"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-perencanaan-iluminasi",
+          "name": "Ahli Muda Perencanaan Iluminasi",
+          "requiredPrograms": [
+            "arsitektur",
+            "konstruksi",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "arsitek-muda-interior",
+          "name": "Arsitek Muda Interior",
+          "requiredPrograms": [
+            "arsitektur",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "6": [
+        {
+          "id": "pelaksana-taman-bangunan-fasilitas-umum-utama",
+          "name": "Pelaksana Taman Bangunan dan Fasilitas Umum Utama",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-interior-madya",
+          "name": "Pengawas Pekerjaan Interior Madya",
+          "requiredPrograms": [
+            "arsitektur",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "5": [
+        {
+          "id": "pelaksana-taman-bangunan-fasilitas-umum",
+          "name": "Pelaksana Taman Bangunan dan Fasilitas Umum",
+          "requiredPrograms": [
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-iluminasi-madya",
+          "name": "Pengawas Pekerjaan Iluminasi Madya",
+          "requiredPrograms": [
+            "arsitektur",
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-interior",
+          "name": "Pengawas Pekerjaan Interior",
+          "requiredPrograms": [
+            "arsitektur",
+            "lanskap-iluminasi-interior"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-interior-madya",
+          "name": "Pelaksana Pekerjaan Interior Madya",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "4": [
+        {
+          "id": "pelaksana-taman-bangunan-fasilitas-umum-muda",
+          "name": "Pelaksana Taman Bangunan dan Fasilitas Umum Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengawas-pekerjaan-iluminasi",
+          "name": "Pengawas Pekerjaan Iluminasi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-interior",
+          "name": "Pelaksana Pekerjaan Interior",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "pelaksana-pekerjaan-iluminasi-level-3",
+          "name": "Pelaksana Pekerjaan Iluminasi Level 3",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "2": [
+        {
+          "id": "tukang-taman-bangunan-gedung-level-2",
+          "name": "Tukang Taman Pada Bangunan Gedung Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pelaksana-pekerjaan-iluminasi-level-2",
+          "name": "Pelaksana Pekerjaan Iluminasi Level 2",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "1": [
+        {
+          "id": "tukang-taman-bangunan-gedung",
+          "name": "Tukang Taman Pada Bangunan Gedung",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    },
+    "manajemen": {
+      "9": [
+        {
+          "id": "ahli-utama-k3-konstruksi",
+          "name": "Ahli Utama K3 Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-keselamatan-konstruksi",
+          "name": "Ahli Utama Keselamatan Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-bidang-keahlian-manajemen-konstruksi",
+          "name": "Ahli Utama Bidang Keahlian Manajemen Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-manajemen-proyek",
+          "name": "Ahli Utama Manajemen Proyek",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-kontrak-kerja-konstruksi",
+          "name": "Ahli Kontrak Kerja Konstruksi",
+          "requiredPrograms": [
+            "konstruksi",
+            "hukum"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-sistem-manajemen-mutu-konstruksi",
+          "name": "Ahli Sistem Manajemen Mutu Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-utama-quantity-surveyor",
+          "name": "Ahli Utama Quantity Surveyor",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "8": [
+        {
+          "id": "ahli-madya-k3-konstruksi",
+          "name": "Ahli Madya K3 Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-keselamatan-konstruksi",
+          "name": "Ahli Madya Keselamatan Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-bidang-keahlian-manajemen-konstruksi",
+          "name": "Ahli Madya Bidang Keahlian Manajemen Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-manajemen-proyek",
+          "name": "Ahli Madya Manajemen Proyek",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-kontrak-kerja-konstruksi",
+          "name": "Ahli Madya Kontrak Kerja Konstruksi",
+          "requiredPrograms": [
+            "konstruksi",
+            "hukum"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-sistem-manajemen-mutu-konstruksi",
+          "name": "Ahli Madya Sistem Manajemen Mutu Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-madya-quantity-surveyor",
+          "name": "Ahli Madya Quantity Surveyor",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "7": [
+        {
+          "id": "ahli-muda-k3-konstruksi",
+          "name": "Ahli Muda K3 Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-keselamatan-konstruksi",
+          "name": "Ahli Muda Keselamatan Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "manajer-logistik-proyek",
+          "name": "Manajer Logistik Proyek",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-bidang-keahlian-manajemen-konstruksi",
+          "name": "Ahli Muda Bidang Keahlian Manajemen Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-manajemen-proyek",
+          "name": "Ahli Muda Manajemen Proyek",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-sistem-manajemen-mutu-konstruksi",
+          "name": "Ahli Muda Sistem Manajemen Mutu Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "ahli-muda-quantity-surveyor",
+          "name": "Ahli Muda Quantity Surveyor",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "6": [
+        {
+          "id": "supervisor-k3-konstruksi-utama",
+          "name": "Supervisor K3 Konstruksi Utama",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "fasilitator-teknis-dalam-pembangunan-infrastruktur-berbasis-masyarakat-utama",
+          "name": "Fasilitator Teknis Dalam Pembangunan Infrastruktur Berbasis Masyarakat Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "quality-engineer",
+          "name": "Quality Engineer",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "quality-assurance-engineer",
+          "name": "Quality Assurance Engineer",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "asesor-badan-usaha",
+          "name": "Asesor Badan Usaha",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "quantity-surveyor-utama",
+          "name": "Quantity Surveyor Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "estimator-biaya-jalan",
+          "name": "Estimator Biaya Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "juru-hitung-kuantitas-utama",
+          "name": "Juru Hitung Kuantitas Utama",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "5": [
+        {
+          "id": "supervisor-k3-konstruksi",
+          "name": "Supervisor K3 Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "fasilitator-teknis-dalam-pembangunan-infrastruktur-berbasis-masyarakat",
+          "name": "Fasilitator Teknis Dalam Pembangunan Infrastruktur Berbasis Masyarakat",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "quality-engineer-madya",
+          "name": "Quality Engineer Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "quality-assurance-engineer-madya",
+          "name": "Quality Assurance Engineer Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "pengendali-mutu-pekerjaan-jembatan",
+          "name": "Pengendali Mutu Pekerjaan Jembatan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "pengendali-mutu-pekerjaan-jalan",
+          "name": "Pengendali Mutu Pekerjaan Jalan",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil/Pendidikan Teknik Sipil/Bangunan"
+        },
+        {
+          "id": "quantity-surveyor-madya",
+          "name": "Quantity Surveyor Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "estimator-biaya-jalan-madya",
+          "name": "Estimator Biaya Jalan Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": "Khusus Teknik Sipil"
+        },
+        {
+          "id": "cost-estimator-bidang-konstruksi",
+          "name": "Cost Estimator Bidang Konstruksi",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-hitung-kuantitas-madya",
+          "name": "Juru Hitung Kuantitas Madya",
+          "requiredPrograms": [
+            "konstruksi"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "4": [
+        {
+          "id": "personil-keselamatan-dan-kesehatan-kerja",
+          "name": "Personil Keselamatan dan Kesehatan Kerja",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "juru-hitung-kuantitas-muda",
+          "name": "Juru Hitung Kuantitas Muda",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ],
+      "3": [
+        {
+          "id": "petugas-keselamatan-dan-kesehatan-kerja-k3-konstruksi",
+          "name": "Petugas Keselamatan dan Kesehatan Kerja (K3) Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        },
+        {
+          "id": "petugas-keselamatan-konstruksi",
+          "name": "Petugas Keselamatan Konstruksi",
+          "requiredPrograms": [
+            "semua"
+          ],
+          "additionalRequirement": null
+        }
+      ]
+    }
+  },
+  "priceMatrix": {
+    "1": {
+      "SKK_Fee": 500000,
+      "Training_Fee": 1000000,
+      "Total": 500000
+    },
+    "2": {
+      "SKK_Fee": 500000.0,
+      "Training_Fee": 1000000,
+      "Total": 660000.0
+    },
+    "3": {
+      "SKK_Fee": 500000.0,
+      "Training_Fee": 1000000,
+      "Total": 840000.0
+    },
+    "4": {
+      "SKK_Fee": 1100000,
+      "Training_Fee": 1000000,
+      "Total": 2100000
+    },
+    "5": {
+      "SKK_Fee": 1200000,
+      "Training_Fee": 1000000,
+      "Total": 2200000
+    },
+    "6": {
+      "SKK_Fee": 1300000,
+      "Training_Fee": 1000000,
+      "Total": 2300000
+    },
+    "7": {
+      "SKK_Fee": 1900000,
+      "Training_Fee": 1000000,
+      "Total": 2900000
+    },
+    "8": {
+      "SKK_Fee": 3000000,
+      "Training_Fee": 1000000,
+      "Total": 4000000
+    },
+    "9": {
+      "SKK_Fee": 3000000.0,
+      "Training_Fee": 1000000,
+      "Total": 2880000.0
+    }
+  }
+}

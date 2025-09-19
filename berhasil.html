@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permohonan SKK Konstruksi - Berhasil</title>
+    <style>
+        :root {
+            --primary-color: #FF8741;
+            --primary-dark: #E67638;
+            --secondary-color: #2D3748;
+            --light-gray: #F7FAFC;
+            --white: #FFFFFF;
+            --green: #38A169;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: var(--secondary-color);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 40px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .main-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .success-icon {
+            font-size: 80px;
+            color: var(--green);
+            margin-bottom: 30px;
+        }
+
+        .success-message {
+            font-size: 20px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .info-text {
+            font-size: 16px;
+            color: var(--dark-gray);
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            border: none;
+            font-size: 16px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">Permohonan SKK Konstruksi</h1>
+        <div class="success-icon">✓</div>
+        <div class="success-message">
+            Pengajuan SKK Anda telah berhasil dikirim!
+        </div>
+        <p class="info-text">
+            Terima kasih atas pengajuan Anda. Kami akan segera memproses permohonan Anda dan menghubungi Anda kembali untuk langkah selanjutnya.
+        </p>
+        <a href="page1.html" class="btn btn-primary">Kembali ke Awal</a>
+    </div>
+</body>
+</html>
